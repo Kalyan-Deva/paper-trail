@@ -4,7 +4,7 @@ A reading list of the research papers, standards and sources behind my work in p
 
 **203 papers · 61 standards · 55 web sources.** Files hosted here: 21 openly licensed papers and 53 RFC / NIST standards. Every other entry links to where you can read it.
 
-- **Browse:** open [`index.html`](index.html) (searchable, every link opens in a new tab), or scroll the tables below.
+- **Browse online:** **https://kalyan-deva.github.io/paper-trail/** (searchable, every link opens in a new tab), or scroll the tables below.
 - **Cite:** [`references.bib`](references.bib) · **Data:** [`catalog.json`](catalog.json) · **Licences of hosted files:** [`LICENSES.md`](LICENSES.md)
 
 ## Contents
