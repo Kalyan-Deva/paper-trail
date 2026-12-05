@@ -1,0 +1,61 @@
+# Web and vendor sources
+
+Specification pages, vendor documentation, blogs and datasets. Links only.
+
+| Source | Title | Link |
+|---|---|---|
+| Android Open Source Project | Verified Boot: Rollback Protection | [open ↗](https://source.android.com/docs/security/features/verifiedboot) |
+| Apple Security Research | iMessage with PQ3 | [open ↗](https://security.apple.com/blog/imessage-pq3/) |
+| Arm Ltd. | Arm TrustZone CryptoCell-312 Technical Reference Manual | [open ↗](https://developer.arm.com/documentation/100774/) |
+| Arm Ltd. | PSA Certified Crypto API | [open ↗](https://arm-software.github.io/psa-api/crypto/) |
+| Arm Ltd. | PSA Certified Crypto API 1.3 PQC Extension | [open ↗](https://arm-software.github.io/psa-api/crypto/1.3/ext-pqc/) |
+| Cloudflare | 1.1.1.1 frequently asked questions: does 1.1.1.1 send EDNS Client Subnet header? | [open ↗](https://developers.cloudflare.com/1.1.1.1/faq/) |
+| Cloudflare | Automatic Key Exchange: faster, post-quantum secure origin handshakes | [open ↗](https://blog.cloudflare.com/automatic-key-exchange-for-origins/) |
+| Cloudflare | Bootstrapping Merkle Tree Certificates | [open ↗](https://blog.cloudflare.com/bootstrap-mtc/) |
+| Cloudflare | Cloudflare Radar: post-quantum adoption | [open ↗](https://radar.cloudflare.com/post-quantum) |
+| Cloudflare | Cloudflare Radar: post-quantum encryption adoption | [open ↗](https://radar.cloudflare.com/adoption-and-usage) |
+| Cloudflare | Cloudflare's post-quantum roadmap | [open ↗](https://blog.cloudflare.com/post-quantum-roadmap/) |
+| Cloudflare | Is your domain post-quantum? (post-quantum visibility) | [open ↗](https://blog.cloudflare.com/post-quantum-visibility/) |
+| Cloudflare | Post-quantum authentication to origins (ML-DSA) | [open ↗](https://blog.cloudflare.com/post-quantum-authentication-to-origins/) |
+| Cloudflare | Radar: origin post-quantum, key transparency and ASPA | [open ↗](https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/) |
+| Cloudflare | State of the post-quantum Internet in 2025 | [open ↗](https://blog.cloudflare.com/pq-2025/) |
+| Espressif Systems | ESP-IDF Programming Guide: Configuration options reference | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html) |
+| Espressif Systems | ESP-IDF Programming Guide: Fatal Errors | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html) |
+| Espressif Systems | ESP-IDF Programming Guide: FreeRTOS (IDF) | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html) |
+| Espressif Systems | ESP-IDF Programming Guide: Mbed TLS and hardware acceleration. | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html) |
+| Espressif Systems | ESP32 Series Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf) |
+| Espressif Systems | ESP32 Technical Reference Manual | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) |
+| Espressif Systems | ESP32-WROVER-E & ESP32-WROVER-IE Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf) |
+| F5 Labs | 2026 State of PQC on the Web | [open ↗](https://www.f5.com/labs/articles/2026-state-of-pqc-on-the-web) |
+| G. Pope | kyber-py | [open ↗](https://github.com/GiacomoPope) |
+| Google | Google Public DNS: EDNS Client Subnet (ECS) guidelines | [open ↗](https://developers.google.com/speed/public-dns/docs/ecs) |
+| Google Security Blog | A new path for Kyber on the web | [open ↗](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html) |
+| HTTP Archive | Web Almanac: Security chapter | [open ↗](https://almanac.httparchive.org/en/2024/security) |
+| J. Schauma | Post-quantum cryptography use on the top 1M sites (monthly scans) | [open ↗](https://www.netmeister.org/blog/pqc-use-2026-09.html) |
+| K. Gopalam | pqdoctor: post-quantum TLS diagnostics, version 0.4.0 | [open ↗](https://pqdoctor.com) |
+| Microsoft | ADV200011: Microsoft Guidance for Addressing Security Feature Bypass in GRUB (CVE-2020-10713) | [open ↗](https://msrc.microsoft.com/update-guide/vulnerability/ADV200011) |
+| NCCoE | Migration to Post-Quantum Cryptography project | [open ↗](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) |
+| NCSC | Timelines for migration to post-quantum cryptography | [open ↗](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) |
+| NSA | CNSA Suite 2.0 FAQ | [open ↗](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) |
+| National Security Agency | The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ | [open ↗](https://media.defense.gov/) |
+| Nordic Semiconductor | nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security). | [open ↗](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html) |
+| Nordic Semiconductor | nRF5340 Product Specification. | [open ↗](https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html) |
+| OpenSSL Project | OpenSSL 3.5 release notes (ML-KEM support) | [open ↗](https://github.com/openssl/openssl/blob/openssl-3.5/CHANGES.md) |
+| Python Cryptographic Authority | pyca/cryptography. | [open ↗](https://cryptography.io/) |
+| Quad9 | Quad9 services | [open ↗](https://docs.quad9.net/services/) |
+| Qualys SSL Labs | SSL Pulse monthly data | [open ↗](https://www.ssllabs.com/ssl-pulse/) |
+| RIPE NCC | RIPE Atlas documentation: user-defined measurements, and credits | [open ↗](https://atlas.ripe.net/docs/getting-started/user-defined-measurements/) |
+| STMicroelectronics | AN4621: STM32L4 and STM32L4+ ultra-low-power features overview | [open ↗](https://www.st.com/resource/en/application_note/an4621-stm32l4-and-stm32l4-ultralowpower-features-overview-stmicroelectronics.pdf) |
+| STMicroelectronics | NUCLEO-L4P5ZG: STM32 Nucleo-144 development board with STM32L4P5ZG MCU. | [open ↗](https://www.st.com/en/evaluation-tools/nucleo-l4p5zg.html) |
+| STMicroelectronics | STM32L4P5/Q5 series: ultra-low-power Arm Cortex-M4 MCUs, 120 MHz, up to 1 MB flash, 320 KB SRAM. | [open ↗](https://www.st.com/en/microcontrollers-microprocessors/stm32l4p5-q5.html) |
+| Signal | Signal Protocol and Post-Quantum Ratchets (SPQR) | [open ↗](https://signal.org/blog/spqr/) |
+| Signal | Technology preview: Sealed sender for Signal | [open ↗](https://signal.org/blog/sealed-sender/) |
+| Signal | The Double Ratchet Algorithm | [open ↗](https://signal.org/docs/specifications/doubleratchet/) |
+| Signal | The PQXDH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/pqxdh/) |
+| Signal | The X3DH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/x3dh/) |
+| mupq/pqm4 | README | [open ↗](https://github.com/mupq/pqm4) |
+| mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4/blob/master/benchmarks.md) |
+|  | NIST pqc-forum, discussion thread on the ML-DSA signing failure rate (discussion, secondhand). |  |
+|  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed). |  |
+|  | STMicroelectronics, application note AN6051, and the STM32L4P5 product page (flash wait states by voltage range and clock). |  |
+|  | esp32-pqc-bench: PQClean ML-KEM, ML-DSA, Falcon and SPHINCS+ with RSA, ECDSA and Ed25519 on the ESP32-D0WD-V3, GitHub repository, 2026 (not peer-reviewed). |  |
