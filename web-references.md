@@ -18,7 +18,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Is your domain post-quantum? (post-quantum visibility) | [open ↗](https://blog.cloudflare.com/post-quantum-visibility/) |
 | Cloudflare | Post-quantum authentication to origins (ML-DSA) | [open ↗](https://blog.cloudflare.com/post-quantum-authentication-to-origins/) |
 | Cloudflare | Radar: origin post-quantum, key transparency and ASPA | [open ↗](https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/) |
-| Cloudflare | State of the post-quantum Internet in 2025 | [open ↗](https://blog.cloudflare.com/pq-2025/) |
 | Espressif Systems | ESP-IDF Programming Guide: Configuration options reference | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html) |
 | Espressif Systems | ESP-IDF Programming Guide: Fatal Errors | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html) |
 | Espressif Systems | ESP-IDF Programming Guide: FreeRTOS (IDF) | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html) |
@@ -34,12 +33,15 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | J. Schauma | Post-quantum cryptography use on the top 1M sites (monthly scans) | [open ↗](https://www.netmeister.org/blog/pqc-use-2026-09.html) |
 | K. Gopalam | pqdoctor: post-quantum TLS diagnostics, version 0.4.0 | [open ↗](https://pqdoctor.com) |
 | Microsoft | ADV200011: Microsoft Guidance for Addressing Security Feature Bypass in GRUB (CVE-2020-10713) | [open ↗](https://msrc.microsoft.com/update-guide/vulnerability/ADV200011) |
+| Microsoft | TLS key exchange policy – Azure Front Door. Microsoft Learn, November 2026 | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
+| Microsoft | Transport Layer Security (TLS) registry settings: ServerCacheTime. Microsoft Learn | [open ↗](https://learn.microsoft.com/en-us/windows-server/security/tls/tls-registry-settings) |
 | NCCoE | Migration to Post-Quantum Cryptography project | [open ↗](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) |
-| NCSC | Timelines for migration to post-quantum cryptography | [open ↗](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) |
 | NSA | CNSA Suite 2.0 FAQ | [open ↗](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) |
 | National Security Agency | The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ | [open ↗](https://media.defense.gov/) |
 | Nordic Semiconductor | nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security). | [open ↗](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html) |
 | Nordic Semiconductor | nRF5340 Product Specification. | [open ↗](https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html) |
+| OpenSSL | SSL_CTX_set1_curves(3), OpenSSL 3.5: SSL_get_negotiated_group | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/) |
+| OpenSSL | SSL_CTX_set_timeout(3) and SSL_CTX_set_options(3), OpenSSL 3.5 | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set_timeout/) |
 | OpenSSL Project | OpenSSL 3.5 release notes (ML-KEM support) | [open ↗](https://github.com/openssl/openssl/blob/openssl-3.5/CHANGES.md) |
 | Python Cryptographic Authority | pyca/cryptography. | [open ↗](https://cryptography.io/) |
 | Quad9 | Quad9 services | [open ↗](https://docs.quad9.net/services/) |
@@ -55,7 +57,16 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Signal | The X3DH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/x3dh/) |
 | mupq/pqm4 | README | [open ↗](https://github.com/mupq/pqm4) |
 | mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4/blob/master/benchmarks.md) |
+|  | Cloudflare. Post-quantum is still safe. Cloudflare blog, 1 December 2026, updated 3 December 2026. https://blog.cloudflare.com/pq-is-still-safe/ | [open ↗](https://blog.cloudflare.com/pq-is-still-safe/) |
+|  | IANA. Secure Shell (SSH) Protocol Parameters. https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml | [open ↗](https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml) |
+|  | IANA. Transport Layer Security (TLS) Parameters, file dated 5 November 2026. https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml | [open ↗](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml) |
+|  | K. Gopalam. Post-quantum TLS across Tranco, Umbrella and Majestic: cohort scan of 15–17 November 2026, corrected 22 November 2026. Project record |  |
+|  | K. Gopalam. The Post-Quantum Paradox: Measuring How Long Classical Cryptography Keeps Protecting Traffic After a Post-Quantum Migration. Preprint, December 2026 |  |
+|  | K. Gopalam. pqdoctor 0.6.2 accuracy pass: benchmark, confirmation and reference-client results. Project record, 6 December 2026 |  |
+|  | Microsoft. TLS key exchange policy – Azure Front Door. Microsoft Learn, November 2026. https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
 |  | NIST pqc-forum, discussion thread on the ML-DSA signing failure rate (discussion, secondhand). |  |
+|  | National Security Agency. Announcing the Commercial National Security Algorithm Suite 2.0. 2022. https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF | [open ↗](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) |
+|  | National Security Agency. Immediate Actions to Push Toward Post-Quantum. Cybersecurity advisory, 1 December 2026. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF | [open ↗](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) |
 |  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed). |  |
 |  | STMicroelectronics, application note AN6051, and the STM32L4P5 product page (flash wait states by voltage range and clock). |  |
 |  | esp32-pqc-bench: PQClean ML-KEM, ML-DSA, Falcon and SPHINCS+ with RSA, ECDSA and Ed25519 on the ESP32-D0WD-V3, GitHub repository, 2026 (not peer-reviewed). |  |

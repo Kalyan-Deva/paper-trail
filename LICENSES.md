@@ -6,10 +6,15 @@
 | `papers/01-pqc-foundations-and-quantum-threat/2025-Gidney-How-to-factor-2048-bit-RSA-integers-with-less-than-a-mi.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2024-Alnahawi-A-Comprehensive-Survey-on-Post-Quantum-TLS.pdf` | Creative Commons licence stated in the PDF: cc by 4.0 |
 | `papers/02-pq-tls-and-protocol-migration/2025-Ganiuly-Managed-TLS-Under-Migration-Authentication-Authority-Ac.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Babbush-Securing-Elliptic-Curve-Cryptocurrencies-against-Quantu.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Baradziej-Moscas-inequality-revisited-a-systematic-review-of-quan.pdf` | Creative Commons licence stated in the PDF: cc by |
 | `papers/02-pq-tls-and-protocol-migration/2026-Blanco-Romero-On-the-Practical-Feasibility-of-Harvest-Now-Decrypt-Lat.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Chou-Network-Impact-of-Post-Quantum-Certificate-Chain-sizes.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Delgado-J-L-Delgado-Observability-for-Post-Quantum-TLS-Readines.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Dubey-Measurement-Study-of-Post-Quantum-Readiness-of-Internet.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Mallick-Study-of-Post-Quantum-Status-of-Widely-Used-Protocols.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Wickramasinghe-Mind-the-Gap-Policy-vs-Reality-in-Post-Quantum-TLS-Depl.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Wilson-Shah-Quantifying-quantum-risk-a-measure-of-crypto-agility.pdf` | arXiv licence http://creativecommons.org/licenses/by-nc-nd/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-source-HQRT-A-Hybrid-Quantum-Resistant-Resumption-Framework-fo.pdf` | Creative Commons licence stated in the PDF: cc by |
 | `papers/03-pqc-on-embedded-and-iot/2025-Segatz-Efficient-Implementation-of-CRYSTALS-KYBER-Key-Encapsul.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/03-pqc-on-embedded-and-iot/2026-Do-Simultaneous-Integration-of-Kyber-and-Dilithium-on-Embe.pdf` | Creative Commons licence stated in the PDF: cc-by 4.0 |
@@ -32,10 +37,11 @@
 | `standards/nist/2024-Stateless-Hash-Based-Digital-Signature-Standard.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2024-Transition-to-Post-Quantum-Cryptography-Standards.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2026-Considerations-for-Achieving-Crypto-Agility-Strategies-and-P.pdf` | NIST publication: US government work, public domain in the US |
+| `standards/nist/2026-NIST-Transition-to-Post-Quantum-Cryptography-Standards-NIST.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/rfc/rfc0768-User-Datagram-Protocol.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc0894-A-Standard-for-the-Transmission-of-IP-Datagrams-ov.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc10024-Post-Quantum-Traditional-PQT-Hybrid-Key-Agreement.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
-| `standards/rfc/rfc10042-ML-KEM-hybrid-key-exchange-for-SSH-mlkem768x25519.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc10042-Post-QuantumTraditional-Hybrid-Key-Exchange-with-t.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc10073-Composite-ML-DSA-for-Use-in-X509-Public-Key-Infras.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc4033-DNS-Security-Introduction-and-Requirements.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc4035-Protocol-Modifications-for-the-DNS-Security-Extens.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
@@ -74,6 +80,7 @@
 | `standards/rfc/rfc9591-The-Flexible-Round-Optimized-Schnorr-Threshold-FRO.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9846-The-Transport-Layer-Security-TLS-Protocol-Version.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9849-TLS-Encrypted-Client-Hello.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9941-Secure-Shell-SSH-Key-Exchange-Method-Using-Hybrid.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9954-Hybrid-Key-Exchange-in-TLS-13.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9955-Hybrid-Signature-Spectrums.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 
