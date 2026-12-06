@@ -10,8 +10,10 @@
 | `papers/02-pq-tls-and-protocol-migration/2026-Baradziej-Moscas-inequality-revisited-a-systematic-review-of-quan.pdf` | Creative Commons licence stated in the PDF: cc by |
 | `papers/02-pq-tls-and-protocol-migration/2026-Blanco-Romero-On-the-Practical-Feasibility-of-Harvest-Now-Decrypt-Lat.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Chou-Network-Impact-of-Post-Quantum-Certificate-Chain-sizes.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
-| `papers/02-pq-tls-and-protocol-migration/2026-Delgado-J-L-Delgado-Observability-for-Post-Quantum-TLS-Readines.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Delgado-Observability-for-Post-Quantum-TLS-Readiness-A-Multi-Su.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Dubey-Measurement-Study-of-Post-Quantum-Readiness-of-Internet.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Feretzakis-A-Ground-Truth-Lab-Dataset-for-Testing-How-TLS-Scanners.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
+| `papers/02-pq-tls-and-protocol-migration/2026-Loizou-Measuring-Post-Quantum-TLS-Deployment-Across-UK-Interne.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Mallick-Study-of-Post-Quantum-Status-of-Widely-Used-Protocols.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Wickramasinghe-Mind-the-Gap-Policy-vs-Reality-in-Post-Quantum-TLS-Depl.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Wilson-Shah-Quantifying-quantum-risk-a-measure-of-crypto-agility.pdf` | arXiv licence http://creativecommons.org/licenses/by-nc-nd/4.0/ |
@@ -37,7 +39,6 @@
 | `standards/nist/2024-Stateless-Hash-Based-Digital-Signature-Standard.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2024-Transition-to-Post-Quantum-Cryptography-Standards.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2026-Considerations-for-Achieving-Crypto-Agility-Strategies-and-P.pdf` | NIST publication: US government work, public domain in the US |
-| `standards/nist/2026-NIST-Transition-to-Post-Quantum-Cryptography-Standards-NIST.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/rfc/rfc0768-User-Datagram-Protocol.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc0894-A-Standard-for-the-Transmission-of-IP-Datagrams-ov.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc10024-Post-Quantum-Traditional-PQT-Hybrid-Key-Agreement.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
@@ -75,6 +76,7 @@
 | `standards/rfc/rfc9019-A-Firmware-Update-Architecture-for-Internet-of-Thi.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9113-HTTP2.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9162-Certificate-Transparency-Version-20.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9370-Multiple-Key-Exchanges-in-the-Internet-Key-Exchang.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9460-Service-Binding-and-Parameter-Specification-via-th.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9591-The-Flexible-Round-Optimized-Schnorr-Threshold-FRO.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |

@@ -2234,7 +2234,7 @@
  {
   "title": "ZMap: Fast Internet-wide Scanning and Its Security Applications",
   "authors": "Z. Durumeric, E. Wustrow and J. A. Halderman",
-  "venue": "In USENIX Security Symposium, 2013",
+  "venue": "In USENIX Security, pages 605–620, 2013. https://www.usenix.org/conference/usenixsecurity13/technical-sessions/paper/durumeric",
   "year": 2013,
   "type": "paper",
   "category": "06-internet-measurement-and-web-pki",
@@ -2514,7 +2514,7 @@
  {
   "title": "The Menlo Report: Ethical Principles Guiding Information and Communication Technology Research",
   "authors": "D. Dittrich and E. Kenneally",
-  "venue": "U.S. Department of Homeland Security, 2012",
+  "venue": "US Department of Homeland Security, Science and Technology Directorate, August 2012. https://www.dhs.gov/publication/csd-menlo-report",
   "year": 2012,
   "type": "paper",
   "category": "06-internet-measurement-and-web-pki",
@@ -3489,11 +3489,13 @@
   "year": 2024,
   "type": "standard",
   "category": null,
-  "ids": {},
+  "ids": {
+   "doi": "10.6028/NIST.IR.8547"
+  },
   "file": "standards/nist/2024-Transition-to-Post-Quantum-Cryptography-Standards.pdf",
   "file_license": "NIST publication: US government work, public domain in the US",
   "read_url": "https://csrc.nist.gov/pubs/ir/8547/final",
-  "source_url": "https://csrc.nist.gov/pubs/ir/8547/final",
+  "source_url": "https://doi.org/10.6028/NIST.IR.8547",
   "bibkey": "standards2024transition"
  },
  {
@@ -3608,9 +3610,9 @@
   "bibkey": "cloudflarecloudflare"
  },
  {
-  "title": "OpenAI and Anthropic. Joint statement on recent advances in cryptography. 5 December 2026. https://www.anthropic.com/news/joint-statement-cryptography",
-  "authors": "",
-  "venue": "",
+  "title": "Joint statement on recent advances in cryptography",
+  "authors": "OpenAI and Anthropic",
+  "venue": "5 December 2026. https://www.anthropic.com/news/joint-statement-cryptography",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3619,12 +3621,12 @@
   "file_license": null,
   "read_url": "https://www.anthropic.com/news/joint-statement-cryptography",
   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "bibkey": "anon2026openai"
+  "bibkey": "openai2026joint"
  },
  {
-  "title": "Microsoft. TLS key exchange policy – Azure Front Door. Microsoft Learn, November 2026. https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
-  "authors": "",
-  "venue": "",
+  "title": "TLS key exchange policy – Azure Front Door",
+  "authors": "Microsoft",
+  "venue": "Microsoft Learn, November 2026. https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -3633,12 +3635,12 @@
   "file_license": null,
   "read_url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
   "source_url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
-  "bibkey": "anon2026microsoft"
+  "bibkey": "microsoft2026exchange"
  },
  {
-  "title": "OWASP CycloneDX. Cryptography Bill of Materials (CycloneDX 1.6, 9 April 2024). https://cyclonedx.org/capabilities/cbom/",
-  "authors": "",
-  "venue": "",
+  "title": "Cryptography Bill of Materials (CycloneDX 1.6, 9 April 2024)",
+  "authors": "OWASP CycloneDX",
+  "venue": "https://cyclonedx.org/capabilities/cbom/",
   "year": 2024,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3647,12 +3649,12 @@
   "file_license": null,
   "read_url": "https://cyclonedx.org/capabilities/cbom/",
   "source_url": "https://cyclonedx.org/capabilities/cbom/",
-  "bibkey": "anon2024owasp"
+  "bibkey": "cyclonedx2024cryptography"
  },
  {
-  "title": "Cloudflare. Post-quantum is still safe. Cloudflare blog, 1 December 2026, updated 3 December 2026. https://blog.cloudflare.com/pq-is-still-safe/",
-  "authors": "",
-  "venue": "",
+  "title": "Post-quantum is still safe",
+  "authors": "Cloudflare",
+  "venue": "Cloudflare blog, 1 December 2026, updated 3 December 2026. https://blog.cloudflare.com/pq-is-still-safe/",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -3661,12 +3663,12 @@
   "file_license": null,
   "read_url": "https://blog.cloudflare.com/pq-is-still-safe/",
   "source_url": "https://blog.cloudflare.com/pq-is-still-safe/",
-  "bibkey": "anon2026cloudflare"
+  "bibkey": "cloudflare2026post"
  },
  {
-  "title": "Chrome Security Team. Keeping HTTPS connections safe in Chrome. Google, 3 December 2026. https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "authors": "",
-  "venue": "",
+  "title": "Keeping HTTPS connections safe in Chrome",
+  "authors": "Chrome Security Team",
+  "venue": "Google, 3 December 2026. https://blog.google/security/keeping-https-connections-safe-in-chrome/",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3675,12 +3677,12 @@
   "file_license": null,
   "read_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
   "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "bibkey": "anon2026chrome"
+  "bibkey": "team2026keeping"
  },
  {
-  "title": "CISA, NSA and NIST. Quantum-Readiness: Migration to Post-Quantum Cryptography. August 2023. https://www.cisa.gov/sites/default/files/2023-08/Quantum-Readiness%20-%20Migration%20to%20Post-Quantum%20Cryptography_508c.pdf",
-  "authors": "",
-  "venue": "",
+  "title": "Quantum-Readiness: Migration to Post-Quantum Cryptography",
+  "authors": "CISA, NSA and NIST",
+  "venue": "August 2023. https://www.cisa.gov/sites/default/files/2023-08/Quantum-Readiness%20-%20Migration%20to%20Post-Quantum%20Cryptography_508c.pdf",
   "year": 2023,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3689,12 +3691,12 @@
   "file_license": null,
   "read_url": "https://www.cisa.gov/sites/default/files/2023-08/Quantum-Readiness\\%20-\\%20Migration\\%20to\\%20Post-Quantum\\%20Cryptography_508c.pdf",
   "source_url": "https://www.cisa.gov/sites/default/files/2023-08/Quantum-Readiness\\%20-\\%20Migration\\%20to\\%20Post-Quantum\\%20Cryptography_508c.pdf",
-  "bibkey": "anon2023cisa"
+  "bibkey": "cisa2023quantum"
  },
  {
-  "title": "National Security Agency. Announcing the Commercial National Security Algorithm Suite 2.0. 2022. https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF",
-  "authors": "",
-  "venue": "",
+  "title": "Announcing the Commercial National Security Algorithm Suite 2.0",
+  "authors": "National Security Agency",
+  "venue": "2022. https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF",
   "year": 2025,
   "type": "web",
   "category": null,
@@ -3703,10 +3705,10 @@
   "file_license": null,
   "read_url": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF",
   "source_url": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF",
-  "bibkey": "anon2025national"
+  "bibkey": "agency2025announcing"
  },
  {
-  "title": "J. L. Delgado. Observability for Post-Quantum TLS Readiness: A Multi-Surface Evidence Framework. arXiv:2605.02978, May 2026. https://arxiv.org/abs/2605.02978",
+  "title": "Observability for Post-Quantum TLS Readiness: A Multi-Surface Evidence Framework",
   "authors": "J. L. Delgado",
   "venue": "arXiv:2605.02978 and IACR ePrint 2026/866, May 2026",
   "year": 2026,
@@ -3716,16 +3718,16 @@
    "arxiv": "2605.02978",
    "eprint": "2026/866"
   },
-  "file": "papers/02-pq-tls-and-protocol-migration/2026-Delgado-J-L-Delgado-Observability-for-Post-Quantum-TLS-Readines.pdf",
+  "file": "papers/02-pq-tls-and-protocol-migration/2026-Delgado-Observability-for-Post-Quantum-TLS-Readiness-A-Multi-Su.pdf",
   "file_license": "arXiv licence http://creativecommons.org/licenses/by/4.0/",
   "read_url": "https://arxiv.org/pdf/2605.02978",
   "source_url": "https://arxiv.org/abs/2605.02978",
-  "bibkey": "delgado2026delgado"
+  "bibkey": "delgado2026observability"
  },
  {
-  "title": "Executive Order 14412. Securing the Nation Against Advanced Cryptographic Attacks. 22 June 2026",
-  "authors": "",
-  "venue": "",
+  "title": "Securing the Nation Against Advanced Cryptographic Attacks",
+  "authors": "Executive Order 14412",
+  "venue": "22 June 2026; Federal Register 91(121), 25 June 2026",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3734,10 +3736,10 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anon2026executive"
+  "bibkey": "anon2026securing"
  },
  {
-  "title": "A. A. Fall. Beyond Mosca's Heuristic: Supported Is Not Protected in Post-Quantum Migration. IACR ePrint 2026/2318. https://eprint.iacr.org/2026/2318",
+  "title": "Beyond Mosca's Heuristic: Supported Is Not Protected in Post-Quantum Migration",
   "authors": "A. A. Fall",
   "venue": "IACR ePrint 2026/2318, 2026",
   "year": 2026,
@@ -3750,12 +3752,12 @@
   "file_license": null,
   "read_url": "https://eprint.iacr.org/2026/2318.pdf",
   "source_url": "https://eprint.iacr.org/2026/2318",
-  "bibkey": "fall2026fall"
+  "bibkey": "fall2026beyond"
  },
  {
-  "title": "K. Gopalam. The Post-Quantum Paradox: Measuring How Long Classical Cryptography Keeps Protecting Traffic After a Post-Quantum Migration. Preprint, December 2026",
-  "authors": "",
-  "venue": "",
+  "title": "The Post-Quantum Paradox: Measuring How Long Classical Cryptography Keeps Protecting Traffic After a Post-Quantum Migration",
+  "authors": "K. Gopalam",
+  "venue": "Preprint, December 2026",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -3764,12 +3766,12 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anon2026gopalam"
+  "bibkey": "gopalam2026post"
  },
  {
-  "title": "IANA. Secure Shell (SSH) Protocol Parameters. https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml",
-  "authors": "",
-  "venue": "",
+  "title": "Secure Shell (SSH) Protocol Parameters",
+  "authors": "IANA",
+  "venue": "https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml",
   "year": null,
   "type": "web",
   "category": null,
@@ -3778,12 +3780,12 @@
   "file_license": null,
   "read_url": "https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml",
   "source_url": "https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml",
-  "bibkey": "anoniana"
+  "bibkey": "ianasecure"
  },
  {
-  "title": "IANA. Transport Layer Security (TLS) Parameters, file dated 5 November 2026. https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
-  "authors": "",
-  "venue": "",
+  "title": "Transport Layer Security (TLS) Parameters, file dated 5 November 2026",
+  "authors": "IANA",
+  "venue": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -3792,12 +3794,12 @@
   "file_license": null,
   "read_url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
   "source_url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
-  "bibkey": "anon2026iana"
+  "bibkey": "iana2026transport"
  },
  {
-  "title": "IBM. Leading the charge on quantum-safe cybersecurity (Quantum-Safe Readiness Index). 8 October 2025. https://www.ibm.com/think/insights/leading-charge-quantum-safe-cybersecurity",
-  "authors": "",
-  "venue": "",
+  "title": "Leading the charge on quantum-safe cybersecurity (Quantum-Safe Readiness Index)",
+  "authors": "IBM",
+  "venue": "8 October 2025. https://www.ibm.com/think/insights/leading-charge-quantum-safe-cybersecurity",
   "year": 2025,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3806,12 +3808,12 @@
   "file_license": null,
   "read_url": "https://www.ibm.com/think/insights/leading-charge-quantum-safe-cybersecurity",
   "source_url": "https://www.ibm.com/think/insights/leading-charge-quantum-safe-cybersecurity",
-  "bibkey": "anon2025leading"
+  "bibkey": "ibm2025leading"
  },
  {
-  "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle. Joint statement on post-quantum cryptography. 2 December 2026 (signatories as listed on 6 December 2026). https://openai.com/index/joint-statement-post-quantum-cryptography/",
-  "authors": "",
-  "venue": "",
+  "title": "Joint statement on post-quantum cryptography",
+  "authors": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle",
+  "venue": "2 December 2026 (signatories as listed on 6 December 2026). https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3820,12 +3822,12 @@
   "file_license": null,
   "read_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
   "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-  "bibkey": "anon2026amazon"
+  "bibkey": "amazon2026joint"
  },
  {
-  "title": "isquantumsafe. Methodology. https://isquantumsafe.net/methodology/",
-  "authors": "",
-  "venue": "",
+  "title": "Methodology",
+  "authors": "isquantumsafe",
+  "venue": "https://isquantumsafe.net/methodology/",
   "year": null,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3834,12 +3836,12 @@
   "file_license": null,
   "read_url": "https://isquantumsafe.net/methodology/",
   "source_url": "https://isquantumsafe.net/methodology/",
-  "bibkey": "anonisquantumsafe"
+  "bibkey": "isquantumsafemethodology"
  },
  {
-  "title": "NIST. Statement on the implications of recent research on cryptographic security. 3 December 2026. https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
-  "authors": "",
-  "venue": "",
+  "title": "Statement on the implications of recent research on cryptographic security",
+  "authors": "NIST",
+  "venue": "3 December 2026. https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3848,12 +3850,12 @@
   "file_license": null,
   "read_url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
   "source_url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
-  "bibkey": "anon2026nist"
+  "bibkey": "nist2026statement"
  },
  {
-  "title": "NIST. NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption. 11 March 2025. https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
-  "authors": "",
-  "venue": "",
+  "title": "NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption",
+  "authors": "NIST",
+  "venue": "11 March 2025. https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
   "year": 2025,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3862,12 +3864,12 @@
   "file_license": null,
   "read_url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
   "source_url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption",
-  "bibkey": "anon2025nist"
+  "bibkey": "nist2025nist"
  },
  {
-  "title": "NIST. Post-Quantum Cryptography Standardization (project page). https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization",
-  "authors": "",
-  "venue": "",
+  "title": "Post-Quantum Cryptography Standardization (project page)",
+  "authors": "NIST",
+  "venue": "https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization",
   "year": null,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3876,28 +3878,12 @@
   "file_license": null,
   "read_url": "https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization",
   "source_url": "https://csrc.nist.gov/Projects/post-quantum-cryptography/post-quantum-cryptography-standardization",
-  "bibkey": "anonnist"
+  "bibkey": "nistpost"
  },
  {
-  "title": "NIST. Transition to Post-Quantum Cryptography Standards. NIST IR 8547, final, 27 October 2026. https://doi.org/10.6028/NIST.IR.8547",
-  "authors": "",
-  "venue": "",
-  "year": 2026,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "doi": "10.6028/NIST.IR.8547"
-  },
-  "file": "standards/nist/2026-NIST-Transition-to-Post-Quantum-Cryptography-Standards-NIST.pdf",
-  "file_license": "NIST publication: US government work, public domain in the US",
-  "read_url": "https://doi.org/10.6028/nist.ir.8547",
-  "source_url": "https://doi.org/10.6028/NIST.IR.8547",
-  "bibkey": "anon2026nistb"
- },
- {
-  "title": "National Security Agency. Immediate Actions to Push Toward Post-Quantum. Cybersecurity advisory, 1 December 2026. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
-  "authors": "",
-  "venue": "",
+  "title": "Immediate Actions to Push Toward Post-Quantum",
+  "authors": "National Security Agency",
+  "venue": "Cybersecurity advisory, 1 December 2026. https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -3906,26 +3892,26 @@
   "file_license": null,
   "read_url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
   "source_url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF",
-  "bibkey": "anon2026national"
+  "bibkey": "agency2026immediate"
  },
  {
-  "title": "Office of Management and Budget. Execution of the Migration to Post-Quantum Cryptography. M-26-15, 24 June 2026",
-  "authors": "",
-  "venue": "",
+  "title": "Execution of the Migration to Post-Quantum Cryptography",
+  "authors": "Office of Management and Budget",
+  "venue": "Memorandum M-26-15, 24 June 2026",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
   "ids": {},
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon2026office"
+  "read_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+  "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+  "bibkey": "management2026execution"
  },
  {
-  "title": "Office of the National Cyber Director, NSA and CISA. Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. 2 December 2026. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
-  "authors": "",
-  "venue": "",
+  "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+  "authors": "Office of the National Cyber Director, NSA and CISA",
+  "venue": "2 December 2026. https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3934,25 +3920,11 @@
   "file_license": null,
   "read_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
   "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
-  "bibkey": "anon2026officeb"
+  "bibkey": "director2026joint"
  },
  {
-  "title": "PostQ. Methodology. https://postq.dev/methodology",
-  "authors": "",
-  "venue": "",
-  "year": null,
-  "type": "paper",
-  "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://postq.dev/methodology",
-  "source_url": "https://postq.dev/methodology",
-  "bibkey": "anonpostq"
- },
- {
-  "title": "PostQuant. https://www.postquant.dev/",
-  "authors": "",
+  "title": "https://www.postquant.dev/",
+  "authors": "PostQuant",
   "venue": "",
   "year": null,
   "type": "paper",
@@ -3962,12 +3934,12 @@
   "file_license": null,
   "read_url": "https://www.postquant.dev/",
   "source_url": "https://www.postquant.dev/",
-  "bibkey": "anonpostquant"
+  "bibkey": "postquanthttps"
  },
  {
-  "title": "PKI Consortium. Post-Quantum Cryptography Capabilities Matrix (archived). https://pkic.org/wg/pqc/pqccm/",
-  "authors": "",
-  "venue": "",
+  "title": "Post-Quantum Cryptography Capabilities Matrix (archived)",
+  "authors": "PKI Consortium",
+  "venue": "https://pkic.org/wg/pqc/pqccm/",
   "year": null,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3976,12 +3948,12 @@
   "file_license": null,
   "read_url": "https://pkic.org/wg/pqc/pqccm/",
   "source_url": "https://pkic.org/wg/pqc/pqccm/",
-  "bibkey": "anonconsortium"
+  "bibkey": "consortiumpost"
  },
  {
-  "title": "PKI Consortium. Post-Quantum Cryptography Maturity Model, version 1.1.0. https://pkic.org/wg/pqc/pqcmm/",
-  "authors": "",
-  "venue": "",
+  "title": "Post-Quantum Cryptography Maturity Model, version 1.1.0",
+  "authors": "PKI Consortium",
+  "venue": "https://pkic.org/wg/pqc/pqcmm/",
   "year": null,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -3990,12 +3962,12 @@
   "file_license": null,
   "read_url": "https://pkic.org/wg/pqc/pqcmm/",
   "source_url": "https://pkic.org/wg/pqc/pqcmm/",
-  "bibkey": "anonconsortiumb"
+  "bibkey": "consortiumpostb"
  },
  {
-  "title": "K. Gopalam. pqdoctor 0.6.2 accuracy pass: benchmark, confirmation and reference-client results. Project record, 6 December 2026",
-  "authors": "",
-  "venue": "",
+  "title": "pqdoctor 0.6.2 accuracy pass: benchmark, confirmation and reference-client results",
+  "authors": "K. Gopalam",
+  "venue": "Project record, 6 December 2026",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -4004,12 +3976,12 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anon2026gopalamb"
+  "bibkey": "gopalam2026pqdoctor"
  },
  {
-  "title": "K. Gopalam. Post-quantum TLS across Tranco, Umbrella and Majestic: cohort scan of 15–17 November 2026, corrected 22 November 2026. Project record",
-  "authors": "",
-  "venue": "",
+  "title": "Post-quantum TLS across Tranco, Umbrella and Majestic: cohort scan of 15–17 November 2026, corrected 22 November 2026",
+  "authors": "K. Gopalam",
+  "venue": "Project record",
   "year": 2026,
   "type": "web",
   "category": null,
@@ -4018,12 +3990,12 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anon2026gopalamc"
+  "bibkey": "gopalam2026postb"
  },
  {
-  "title": "PQprobe. Documentation. https://pqprobe.com/docs",
-  "authors": "",
-  "venue": "",
+  "title": "Documentation",
+  "authors": "PQprobe",
+  "venue": "https://pqprobe.com/docs",
   "year": null,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -4032,12 +4004,12 @@
   "file_license": null,
   "read_url": "https://pqprobe.com/docs",
   "source_url": "https://pqprobe.com/docs",
-  "bibkey": "anonpqprobe"
+  "bibkey": "pqprobedocumentation"
  },
  {
-  "title": "Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH. RFC 10042 (Informational), August 2026. https://datatracker.ietf.org/doc/rfc10042/",
+  "title": "Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH",
   "authors": "",
-  "venue": "",
+  "venue": "RFC 10042 (Informational), August 2026. https://datatracker.ietf.org/doc/rfc10042/",
   "year": 2026,
   "type": "standard",
   "category": null,
@@ -4046,30 +4018,31 @@
   },
   "file": "standards/rfc/rfc10042-Post-QuantumTraditional-Hybrid-Key-Exchange-with-t.pdf",
   "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc10042.pdf",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc10042",
   "source_url": "https://www.rfc-editor.org/rfc/rfc10042",
   "bibkey": "anon2026post"
  },
  {
-  "title": "S. Bradner. Key words for use in RFCs to Indicate Requirement Levels. RFC 2119, March 1997. https://www.rfc-editor.org/rfc/rfc2119",
-  "authors": "",
-  "venue": "",
+  "title": "Key words for use in RFCs to Indicate Requirement Levels",
+  "authors": "S. Bradner",
+  "venue": "RFC 2119, March 1997. https://www.rfc-editor.org/rfc/rfc2119",
   "year": 1997,
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "2119"
+   "rfc": "2119",
+   "doi": "10.17487/rfc2119"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc2119",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc2119",
-  "bibkey": "anon1997bradner"
+  "source_url": "https://doi.org/10.17487/rfc2119",
+  "bibkey": "bradner1997words"
  },
  {
-  "title": "B. Leiba. Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words. RFC 8174, May 2017. https://www.rfc-editor.org/rfc/rfc8174",
-  "authors": "",
-  "venue": "",
+  "title": "Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words",
+  "authors": "B. Leiba",
+  "venue": "RFC 8174, May 2017. https://www.rfc-editor.org/rfc/rfc8174",
   "year": 2017,
   "type": "standard",
   "category": null,
@@ -4080,12 +4053,12 @@
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc8174",
   "source_url": "https://www.rfc-editor.org/rfc/rfc8174",
-  "bibkey": "anon2017leiba"
+  "bibkey": "leiba2017ambiguity"
  },
  {
-  "title": "Secure Shell (SSH) Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512: sntrup761x25519-sha512. RFC 9941 (Informational), April 2026. https://datatracker.ietf.org/doc/rfc9941/",
+  "title": "Secure Shell (SSH) Key Exchange Method Using Hybrid Streamlined NTRU Prime sntrup761 and X25519 with SHA-512: sntrup761x25519-sha512",
   "authors": "",
-  "venue": "",
+  "venue": "RFC 9941 (Informational), April 2026. https://datatracker.ietf.org/doc/rfc9941/",
   "year": 2026,
   "type": "standard",
   "category": null,
@@ -4094,14 +4067,14 @@
   },
   "file": "standards/rfc/rfc9941-Secure-Shell-SSH-Key-Exchange-Method-Using-Hybrid.pdf",
   "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc9941.pdf",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9941",
   "source_url": "https://www.rfc-editor.org/rfc/rfc9941",
   "bibkey": "anon2026secure"
  },
  {
-  "title": "P. Sarkar. Beyond the Handshake: PSKs, Session Resumption, and KeyUpdate in Post-Quantum TLS Migration. SSRN, August 2026. https://doi.org/10.2139/ssrn.7362158",
-  "authors": "",
-  "venue": "",
+  "title": "Beyond the Handshake: PSKs, Session Resumption, and KeyUpdate in Post-Quantum TLS Migration",
+  "authors": "P. Sarkar",
+  "venue": "SSRN, August 2026. https://doi.org/10.2139/ssrn.7362158",
   "year": 2026,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -4112,12 +4085,12 @@
   "file_license": null,
   "read_url": "https://doi.org/10.2139/ssrn.7362158",
   "source_url": "https://doi.org/10.2139/ssrn.7362158",
-  "bibkey": "anon2026sarkar"
+  "bibkey": "sarkar2026beyond"
  },
  {
-  "title": "NIST NCCoE. Migration to Post-Quantum Cryptography. SP 1800-38A/B/C, preliminary drafts, 2023. https://www.nccoe.nist.gov/publications/practice-guide/migration-post-quantum-cryptography-nist-sp-1800-38-practice-guide",
-  "authors": "",
-  "venue": "",
+  "title": "Migration to Post-Quantum Cryptography",
+  "authors": "NIST NCCoE",
+  "venue": "SP 1800-38A/B/C, preliminary drafts, 2023. https://www.nccoe.nist.gov/publications/practice-guide/migration-post-quantum-cryptography-nist-sp-1800-38-practice-guide",
   "year": 2023,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -4126,12 +4099,12 @@
   "file_license": null,
   "read_url": "https://www.nccoe.nist.gov/publications/practice-guide/migration-post-quantum-cryptography-nist-sp-1800-38-practice-guide",
   "source_url": "https://www.nccoe.nist.gov/publications/practice-guide/migration-post-quantum-cryptography-nist-sp-1800-38-practice-guide",
-  "bibkey": "anon2023nist"
+  "bibkey": "nccoe2023migration"
  },
  {
-  "title": "Use of ML-DSA in TLS 1.3. Internet-Draft draft-ietf-tls-mldsa-06, September 2026. https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/",
-  "authors": "",
-  "venue": "",
+  "title": "Internet-Draft draft-ietf-tls-mldsa-06, September 2026",
+  "authors": "Use of ML-DSA in TLS 1.3",
+  "venue": "https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/",
   "year": 2026,
   "type": "standard",
   "category": null,
@@ -4143,9 +4116,9 @@
   "bibkey": "anon2026internet"
  },
  {
-  "title": "ML-KEM Post-Quantum Key Agreement for TLS 1.3. Internet-Draft draft-ietf-tls-mlkem-11, September 2026. https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/",
-  "authors": "",
-  "venue": "",
+  "title": "Internet-Draft draft-ietf-tls-mlkem-11, September 2026",
+  "authors": "ML-KEM Post-Quantum Key Agreement for TLS 1.3",
+  "venue": "https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/",
   "year": 2026,
   "type": "standard",
   "category": null,
@@ -4154,12 +4127,12 @@
   "file_license": null,
   "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/",
   "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/",
-  "bibkey": "anon2026postb"
+  "bibkey": "anon2026internetb"
  },
  {
-  "title": "B. Vicente (ed.). PQC Readiness Observability Gaps in Networked Computing Environments. Internet-Draft draft-vicente-pquip-pqc-readiness-gaps-05, September 2026. https://datatracker.ietf.org/doc/draft-vicente-pquip-pqc-readiness-gaps/",
-  "authors": "",
-  "venue": "",
+  "title": "PQC Readiness Observability Gaps in Networked Computing Environments",
+  "authors": "B. Vicente (ed.)",
+  "venue": "Internet-Draft draft-vicente-pquip-pqc-readiness-gaps-05, 13 September 2026, work in progress",
   "year": 2026,
   "type": "standard",
   "category": null,
@@ -4168,7 +4141,86 @@
   "file_license": null,
   "read_url": "https://datatracker.ietf.org/doc/draft-vicente-pquip-pqc-readiness-gaps/",
   "source_url": "https://datatracker.ietf.org/doc/draft-vicente-pquip-pqc-readiness-gaps/",
-  "bibkey": "anon2026vicente"
+  "bibkey": "ed2026readiness"
+ },
+ {
+  "title": "Australian PQC Observatory, measurement of 2026-10",
+  "authors": "Cyber Threat Intelligence Lab, UNSW Sydney",
+  "venue": "https://cgi.cse.unsw.edu.au/ aupqc/web.html, accessed 6 December 2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://cgi.cse.unsw.edu.au/~aupqc/web.html",
+  "source_url": "https://cgi.cse.unsw.edu.au/~aupqc/web.html",
+  "bibkey": "lab2026australian"
+ },
+ {
+  "title": "When Hybrid TLS Is Not Enough: Parser Robustness, API Exposure, and Policy Drift in Post-Quantum TLS 1.3",
+  "authors": "A. Aydeger and E. Zeydan",
+  "venue": "In IEEE CNS, 2026. https://doi.org/10.1109/CNS69863.2026.11720907",
+  "year": 2026,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {
+   "doi": "10.1109/CNS69863.2026.11720907"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://zenodo.org/records/24775318",
+  "source_url": "https://doi.org/10.1109/CNS69863.2026.11720907",
+  "bibkey": "aydeger2026when"
+ },
+ {
+  "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+  "authors": "G. Feretzakis and A. Papaspyridis",
+  "venue": "arXiv:2612.05462, December 2026. https://arxiv.org/abs/2612.05462",
+  "year": 2026,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {
+   "arxiv": "2612.05462"
+  },
+  "file": "papers/02-pq-tls-and-protocol-migration/2026-Feretzakis-A-Ground-Truth-Lab-Dataset-for-Testing-How-TLS-Scanners.pdf",
+  "file_license": "arXiv licence http://creativecommons.org/licenses/by/4.0/",
+  "read_url": "https://arxiv.org/pdf/2612.05462",
+  "source_url": "https://arxiv.org/abs/2612.05462",
+  "bibkey": "feretzakis2026ground"
+ },
+ {
+  "title": "Measuring Post-Quantum TLS Deployment Across UK Internet Sectors",
+  "authors": "K. Loizou and E. Ghadafi",
+  "venue": "arXiv:2608.02147, August 2026. https://arxiv.org/abs/2608.02147",
+  "year": 2026,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {
+   "arxiv": "2608.02147"
+  },
+  "file": "papers/02-pq-tls-and-protocol-migration/2026-Loizou-Measuring-Post-Quantum-TLS-Deployment-Across-UK-Interne.pdf",
+  "file_license": "arXiv licence http://creativecommons.org/licenses/by/4.0/",
+  "read_url": "https://arxiv.org/pdf/2608.02147",
+  "source_url": "https://arxiv.org/abs/2608.02147",
+  "bibkey": "loizou2026measuring"
+ },
+ {
+  "title": "Remote ATtestation procedureS (RATS) Architecture",
+  "authors": "H. Birkholz, D. Thaler, M. Richardson, N. Smith and W. Pan",
+  "venue": "RFC 9334, January 2023. https://doi.org/10.17487/RFC9334",
+  "year": 2023,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "doi": "10.17487/RFC9334",
+   "rfc": "9334"
+  },
+  "file": "standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9334.pdf",
+  "source_url": "https://doi.org/10.17487/RFC9334",
+  "bibkey": "birkholz2023remote"
  },
  {
   "title": "Early Data (0-RTT). Adaptive Media Delivery documentation",
@@ -4238,7 +4290,7 @@
   "file_license": null,
   "read_url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
   "source_url": "https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy",
-  "bibkey": "microsoft2026exchange"
+  "bibkey": "microsoft2026exchangeb"
  },
  {
   "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations",
@@ -4357,20 +4409,6 @@
   "read_url": "https://www.ewadirect.com/journal/aorpm/article/view/28965/pdf",
   "source_url": "",
   "bibkey": "cox1962renewal"
- },
- {
-  "title": "Securing the Nation Against Advanced Cryptographic Attacks",
-  "authors": "Executive Order 14412",
-  "venue": "22 June 2026; Federal Register 91(121), 25 June 2026",
-  "year": 2026,
-  "type": "paper",
-  "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon2026securing"
  },
  {
   "title": "Sur les tableaux de corrélation dont les marges sont données",
@@ -4563,20 +4601,6 @@
   "bibkey": "mozillasslimpl"
  },
  {
-  "title": "Execution of the Migration to Post-Quantum Cryptography",
-  "authors": "Office of Management and Budget",
-  "venue": "Memorandum M-26-15, 24 June 2026",
-  "year": 2026,
-  "type": "paper",
-  "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
-  "source_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
-  "bibkey": "management2026execution"
- },
- {
   "title": "SSL_CTX_set1_curves(3), OpenSSL 3.5: SSL_get_negotiated_group",
   "authors": "OpenSSL",
   "venue": "",
@@ -4707,20 +4731,6 @@
   "read_url": "https://learn.microsoft.com/en-us/windows-server/security/tls/tls-registry-settings",
   "source_url": "https://learn.microsoft.com/en-us/windows-server/security/tls/tls-registry-settings",
   "bibkey": "microsofttransport"
- },
- {
-  "title": "PQC Readiness Observability Gaps in Networked Computing Environments",
-  "authors": "B. Vicente (ed.)",
-  "venue": "Internet-Draft draft-vicente-pquip-pqc-readiness-gaps-05, 13 September 2026, work in progress",
-  "year": 2026,
-  "type": "standard",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://datatracker.ietf.org/doc/draft-vicente-pquip-pqc-readiness-gaps/",
-  "source_url": "https://datatracker.ietf.org/doc/draft-vicente-pquip-pqc-readiness-gaps/",
-  "bibkey": "ed2026readiness"
  },
  {
   "title": "Quantifying quantum risk: a measure of crypto agility",
@@ -5140,7 +5150,7 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anonnistb"
+  "bibkey": "anonnist"
  },
  {
   "title": "PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed).",
@@ -5899,7 +5909,7 @@
   "file_license": null,
   "read_url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins/",
   "source_url": "https://blog.cloudflare.com/post-quantum-authentication-to-origins/",
-  "bibkey": "cloudflare2026post"
+  "bibkey": "cloudflare2026postb"
  },
  {
   "title": "Bootstrapping Merkle Tree Certificates",
