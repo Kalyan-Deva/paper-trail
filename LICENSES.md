@@ -5,6 +5,7 @@
 | `papers/01-pqc-foundations-and-quantum-threat/2018-Ducas-CRYSTALS-Dilithium-a-lattice-based-digital-signature-sc.pdf` | Creative Commons licence stated in the PDF: cc-by 4.0 |
 | `papers/01-pqc-foundations-and-quantum-threat/2025-Gidney-How-to-factor-2048-bit-RSA-integers-with-less-than-a-mi.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2024-Alnahawi-A-Comprehensive-Survey-on-Post-Quantum-TLS.pdf` | Creative Commons licence stated in the PDF: cc by 4.0 |
+| `papers/02-pq-tls-and-protocol-migration/2024-Rauwolf-On-Non-Occurrence-of-the-Inspection-Paradox.pdf` | Creative Commons licence stated in the PDF: cc by |
 | `papers/02-pq-tls-and-protocol-migration/2025-Ganiuly-Managed-TLS-Under-Migration-Authentication-Authority-Ac.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Babbush-Securing-Elliptic-Curve-Cryptocurrencies-against-Quantu.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Baradziej-Moscas-inequality-revisited-a-systematic-review-of-quan.pdf` | Creative Commons licence stated in the PDF: cc by |
@@ -54,7 +55,6 @@
 | `standards/rfc/rfc5869-HMAC-based-Extract-and-Expand-Key-Derivation-Funct.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc5903-Elliptic-Curve-Groups-modulo-a-Prime-ECP-Groups-fo.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc6797-HTTP-Strict-Transport-Security-HSTS.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
-| `standards/rfc/rfc6928-Increasing-TCPs-Initial-Window.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc6979-Deterministic-Usage-of-the-Digital-Signature-Algor.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc7696-Guidelines-for-Cryptographic-Algorithm-Agility-and.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc7748-Elliptic-Curves-for-Security.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
@@ -69,19 +69,21 @@
 | `standards/rfc/rfc8439-ChaCha20-and-Poly1305-for-IETF-Protocols.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8484-DNS-Queries-over-HTTPS-DoH.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8554-Leighton-Micali-Hash-Based-Signatures.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
-| `standards/rfc/rfc8879-TLS-Certificate-Compression.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc8879-A-Ghedini-V-Vasiliev-TLS-Certificate-Compression-R.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8996-Deprecating-TLS-10-and-TLS-11.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9000-QUIC-A-UDP-Based-Multiplexed-and-Secure-Transport.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9001-Using-TLS-to-Secure-QUIC.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9019-A-Firmware-Update-Architecture-for-Internet-of-Thi.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9113-HTTP2.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
-| `standards/rfc/rfc9162-Certificate-Transparency-Version-20.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9162-B-Laurie-E-Messeri-R-Stradling-Certificate-Transpa.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9370-Multiple-Key-Exchanges-in-the-Internet-Key-Exchang.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9460-Service-Binding-and-Parameter-Specification-via-th.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9591-The-Flexible-Round-Optimized-Schnorr-Threshold-FRO.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9846-The-Transport-Layer-Security-TLS-Protocol-Version.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9849-TLS-Encrypted-Client-Hello.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9881-httpswwwrfc-editororginforfc9881.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9909-httpswwwrfc-editororginforfc9909.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9941-Secure-Shell-SSH-Key-Exchange-Method-Using-Hybrid.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9954-Hybrid-Key-Exchange-in-TLS-13.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9955-Hybrid-Signature-Spectrums.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |

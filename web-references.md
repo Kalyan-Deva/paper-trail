@@ -17,7 +17,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Cloudflare's post-quantum roadmap | [open ↗](https://blog.cloudflare.com/post-quantum-roadmap/) |
 | Cloudflare | Is your domain post-quantum? (post-quantum visibility) | [open ↗](https://blog.cloudflare.com/post-quantum-visibility/) |
 | Cloudflare | Post-quantum authentication to origins (ML-DSA) | [open ↗](https://blog.cloudflare.com/post-quantum-authentication-to-origins/) |
-| Cloudflare | Post-quantum is still safe | [open ↗](https://blog.cloudflare.com/pq-is-still-safe/) |
+| Cloudflare | Post-quantum cryptography is still safe | [open ↗](https://blog.cloudflare.com/pq-is-still-safe/) |
 | Cloudflare | Radar: origin post-quantum, key transparency and ASPA | [open ↗](https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/) |
 | Espressif Systems | ESP-IDF Programming Guide: Configuration options reference | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html) |
 | Espressif Systems | ESP-IDF Programming Guide: Fatal Errors | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html) |
@@ -67,6 +67,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | mupq/pqm4 | README | [open ↗](https://github.com/mupq/pqm4) |
 | mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4/blob/master/benchmarks.md) |
 |  | NIST pqc-forum, discussion thread on the ML-DSA signing failure rate (discussion, secondhand). |  |
+|  | National Security Agency, Commercial National Security Algorithm Suite 2.0, 2022 |  |
 |  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed). |  |
 |  | STMicroelectronics, application note AN6051, and the STM32L4P5 product page (flash wait states by voltage range and clock). |  |
 |  | esp32-pqc-bench: PQClean ML-KEM, ML-DSA, Falcon and SPHINCS+ with RSA, ECDSA and Ed25519 on the ESP32-D0WD-V3, GitHub repository, 2026 (not peer-reviewed). |  |

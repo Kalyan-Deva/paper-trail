@@ -3652,7 +3652,7 @@
   "bibkey": "cyclonedx2024cryptography"
  },
  {
-  "title": "Post-quantum is still safe",
+  "title": "Post-quantum cryptography is still safe",
   "authors": "Cloudflare",
   "venue": "Cloudflare blog, 1 December 2026, updated 3 December 2026. https://blog.cloudflare.com/pq-is-still-safe/",
   "year": 2026,
@@ -4668,8 +4668,8 @@
   "ids": {
    "doi": "10.3390/stats7020024"
   },
-  "file": null,
-  "file_license": null,
+  "file": "papers/02-pq-tls-and-protocol-migration/2024-Rauwolf-On-Non-Occurrence-of-the-Inspection-Paradox.pdf",
+  "file_license": "Creative Commons licence stated in the PDF: cc by",
   "read_url": "https://www.mdpi.com/2571-905X/7/2/24/pdf?version=1714379227",
   "source_url": "https://doi.org/10.3390/stats7020024",
   "bibkey": "rauwolf2024occurrence"
@@ -4747,6 +4747,300 @@
   "read_url": "https://arxiv.org/pdf/2606.17116",
   "source_url": "https://arxiv.org/abs/2606.17116",
   "bibkey": "wilsonshah2026quantifying"
+ },
+ {
+  "title": "P. W. Shor, \"Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer,\" SIAM Journal on Computing, 26(5), 1997",
+  "authors": "",
+  "venue": "",
+  "year": 1997,
+  "type": "paper",
+  "category": "01-pqc-foundations-and-quantum-threat",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon1997shor"
+ },
+ {
+  "title": "https://falcon-sign.info/",
+  "authors": "P.-A. Fouque et al., Falcon: Fast-Fourier Lattice-based Compact Signatures over NTRU, specification v1.2, NIST PQC Round 3 submission, 2020",
+  "venue": "",
+  "year": 2020,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://falcon-sign.info/",
+  "source_url": "https://falcon-sign.info/",
+  "bibkey": "al2020https"
+ },
+ {
+  "title": "https://datatracker.ietf.org/doc/draft-ietf-lamps-fn-dsa-certificates/",
+  "authors": "IETF LAMPS, Algorithm Identifiers for FN-DSA in X.509 certificates, draft-ietf-lamps-fn-dsa-certificates, work in progress, 2026",
+  "venue": "",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-fn-dsa-certificates/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-fn-dsa-certificates/",
+  "bibkey": "lamps2026https"
+ },
+ {
+  "title": "National Security Agency, Commercial National Security Algorithm Suite 2.0, 2022",
+  "authors": "",
+  "venue": "",
+  "year": 2022,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon2022national"
+ },
+ {
+  "title": "L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, P. Schwabe, G. Seiler, D. Stehle, \"CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme,\" IACR TCHES, 2018(1)",
+  "authors": "",
+  "venue": "",
+  "year": 2018,
+  "type": "paper",
+  "category": "01-pqc-foundations-and-quantum-threat",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon2018ducas"
+ },
+ {
+  "title": "V. Lyubashevsky, \"Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures,\" ASIACRYPT 2009, LNCS 5912",
+  "authors": "",
+  "venue": "",
+  "year": 2009,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon2009lyubashevsky"
+ },
+ {
+  "title": "D. J. Bernstein, A. Hulsing, S. Kolbl, R. Niederhagen, J. Rijneveld, P. Schwabe, \"The SPHINCS^+ Signature Framework,\" ACM CCS 2019",
+  "authors": "",
+  "venue": "",
+  "year": 2019,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon2019bernstein"
+ },
+ {
+  "title": "D. Cooper et al., Internet X.509 Public Key Infrastructure Certificate and CRL Profile, RFC 5280, 2008",
+  "authors": "",
+  "venue": "",
+  "year": 2008,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "5280"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc5280",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc5280",
+  "bibkey": "anon2008cooper"
+ },
+ {
+  "title": "B. Laurie, A. Langley, E. Kasper, Certificate Transparency, RFC 6962, 2013",
+  "authors": "",
+  "venue": "",
+  "year": 2013,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "6962"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc6962",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6962",
+  "bibkey": "anon2013laurie"
+ },
+ {
+  "title": "B. Laurie, E. Messeri, R. Stradling, Certificate Transparency Version 2.0, RFC 9162, 2021",
+  "authors": "B. Laurie, E. Messeri, R. Stradling",
+  "venue": "RFC 9162, 2021",
+  "year": 2021,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9162"
+  },
+  "file": "standards/rfc/rfc9162-B-Laurie-E-Messeri-R-Stradling-Certificate-Transpa.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9162.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9162",
+  "bibkey": "laurie2021laurie"
+ },
+ {
+  "title": "https://www.rfc-editor.org/info/rfc9881",
+  "authors": "IETF LAMPS, Internet X.509 Public Key Infrastructure: Algorithm Identifiers for the Module-Lattice-Based Digital Signature Algorithm (ML-DSA), RFC 9881, October 2025",
+  "venue": "",
+  "year": 2025,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9881"
+  },
+  "file": "standards/rfc/rfc9881-httpswwwrfc-editororginforfc9881.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9881.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9881",
+  "bibkey": "lamps2025https"
+ },
+ {
+  "title": "https://www.rfc-editor.org/info/rfc9909",
+  "authors": "K. Bashiri, S. Fluhrer, S. Gazdag, D. Van Geest, S. Kousidis, Algorithm Identifiers for the Stateless Hash-Based Digital Signature Algorithm (SLH-DSA), RFC 9909, December 2025",
+  "venue": "",
+  "year": 2025,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9909"
+  },
+  "file": "standards/rfc/rfc9909-httpswwwrfc-editororginforfc9909.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9909.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9909",
+  "bibkey": "bashiri2025https"
+ },
+ {
+  "title": "J. Chu, N. Dukkipati, Y. Cheng, M. Mathis, Increasing TCP's Initial Window, RFC 6928, 2013",
+  "authors": "",
+  "venue": "",
+  "year": 2013,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "6928"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc6928",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6928",
+  "bibkey": "anon2013dukkipati"
+ },
+ {
+  "title": "A. Ghedini, V. Vasiliev, TLS Certificate Compression, RFC 8879, 2020",
+  "authors": "A. Ghedini, V. Vasiliev",
+  "venue": "RFC 8879, 2020",
+  "year": 2020,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8879"
+  },
+  "file": "standards/rfc/rfc8879-A-Ghedini-V-Vasiliev-TLS-Certificate-Compression-R.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8879.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8879",
+  "bibkey": "ghedini2020ghedini"
+ },
+ {
+  "title": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
+  "authors": "B. Westerbaan, \"Sizing Up Post-Quantum Signatures,\" Cloudflare blog, November 2021",
+  "venue": "",
+  "year": 2021,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
+  "source_url": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
+  "bibkey": "westerbaan2021https"
+ },
+ {
+  "title": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/",
+  "authors": "IETF LAMPS, Composite ML-DSA for use in X.509 Public Key Infrastructure, draft-ietf-lamps-pq-composite-sigs, work in progress",
+  "venue": "",
+  "year": null,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/",
+  "bibkey": "lampshttps"
+ },
+ {
+  "title": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+  "authors": "IETF TLS, TLS Trust Anchor Identifiers, draft-ietf-tls-trust-anchor-ids, work in progress",
+  "venue": "",
+  "year": null,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+  "bibkey": "tlshttps"
+ },
+ {
+  "title": "P. Schwabe, D. Stebila, T. Wiggers, \"Post-Quantum TLS Without Handshake Signatures,\" ACM CCS 2020",
+  "authors": "",
+  "venue": "",
+  "year": 2020,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "anon2020schwabe"
+ },
+ {
+  "title": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+  "authors": "D. Benjamin, D. O'Brien, B. E. Westerbaan, L. Valenta, F. Valsorda, Merkle Tree Certificates, draft-ietf-plants-merkle-tree-certs-09, IETF PLANTS working group, 2 December 2026, work in progress",
+  "venue": "",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+  "bibkey": "benjamin2026https"
+ },
+ {
+  "title": "Chrome Security Team, \"Keeping HTTPS Connections Safe in Chrome,\" Google, 3 December 2026",
+  "authors": "",
+  "venue": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "year": 2026,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+  "bibkey": "anon2026chrome"
  },
  {
   "title": "CRYSTALS-Dilithium: a lattice-based digital signature scheme",
@@ -5546,38 +5840,6 @@
   "bibkey": "josefsson2017edwards"
  },
  {
-  "title": "RFC 6928: Increasing TCP's Initial Window",
-  "authors": "J. Chu et al.",
-  "venue": "RFC 6928, 2013",
-  "year": 2013,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "6928"
-  },
-  "file": "standards/rfc/rfc6928-Increasing-TCPs-Initial-Window.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc6928",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc6928",
-  "bibkey": "al2013increasing"
- },
- {
-  "title": "RFC 8879: TLS Certificate Compression",
-  "authors": "A. Ghedini, V. Vasiliev",
-  "venue": "RFC 8879, 2020",
-  "year": 2020,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "8879"
-  },
-  "file": "standards/rfc/rfc8879-TLS-Certificate-Compression.pdf",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc8879",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc8879",
-  "bibkey": "ghedini2020certificate"
- },
- {
   "title": "The PQXDH Key Agreement Protocol",
   "authors": "Signal",
   "venue": "Signal specification, 2023",
@@ -5748,22 +6010,6 @@
   "read_url": "https://www.rfc-editor.org/rfc/rfc7914",
   "source_url": "https://www.rfc-editor.org/rfc/rfc7914",
   "bibkey": "percival2016scrypt"
- },
- {
-  "title": "RFC 9162: Certificate Transparency Version 2.0",
-  "authors": "B. Laurie, E. Messeri, R. Stradling",
-  "venue": "RFC 9162, 2021",
-  "year": 2021,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "9162"
-  },
-  "file": "standards/rfc/rfc9162-Certificate-Transparency-Version-20.pdf",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc9162",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc9162",
-  "bibkey": "laurie2021certificate"
  },
  {
   "title": "RFC 8291: Message Encryption for Web Push",
