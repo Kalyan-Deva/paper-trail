@@ -5,6 +5,8 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Source | Title | Link |
 |---|---|---|
 | Android Open Source Project | Verified Boot: Rollback Protection | [open ↗](https://source.android.com/docs/security/features/verifiedboot) |
+| Apple | Apple Root Program Policy, Version 2.0 | [open ↗](https://github.com/apple/apple-root-program/blob/main/policy.md) |
+| Apple | Apple's Certificate Transparency Policy, Version 1.1 | [open ↗](https://github.com/apple/apple-root-program/blob/main/ct/ct-policy.md) |
 | Apple Security Research | iMessage with PQ3 | [open ↗](https://security.apple.com/blog/imessage-pq3/) |
 | Arm Ltd. | Arm TrustZone CryptoCell-312 Technical Reference Manual | [open ↗](https://developer.arm.com/documentation/100774/) |
 | Arm Ltd. | PSA Certified Crypto API | [open ↗](https://arm-software.github.io/psa-api/crypto/) |
@@ -12,6 +14,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | 1.1.1.1 frequently asked questions: does 1.1.1.1 send EDNS Client Subnet header? | [open ↗](https://developers.cloudflare.com/1.1.1.1/faq/) |
 | Cloudflare | Automatic Key Exchange: faster, post-quantum secure origin handshakes | [open ↗](https://blog.cloudflare.com/automatic-key-exchange-for-origins/) |
 | Cloudflare | Bootstrapping Merkle Tree Certificates | [open ↗](https://blog.cloudflare.com/bootstrap-mtc/) |
+| Cloudflare | Building a post-quantum certificate authority with Merkle Tree Certificates | [open ↗](https://blog.cloudflare.com/pq-ca-with-mtcs/) |
 | Cloudflare | Cloudflare Radar: post-quantum adoption | [open ↗](https://radar.cloudflare.com/post-quantum) |
 | Cloudflare | Cloudflare Radar: post-quantum encryption adoption | [open ↗](https://radar.cloudflare.com/adoption-and-usage) |
 | Cloudflare | Cloudflare's post-quantum roadmap | [open ↗](https://blog.cloudflare.com/post-quantum-roadmap/) |
@@ -29,9 +32,12 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | F5 Labs | 2026 State of PQC on the Web | [open ↗](https://www.f5.com/labs/articles/2026-state-of-pqc-on-the-web) |
 | G. Pope | kyber-py | [open ↗](https://github.com/GiacomoPope) |
 | Google | Google Public DNS: EDNS Client Subnet (ECS) guidelines | [open ↗](https://developers.google.com/speed/public-dns/docs/ecs) |
+| Google Chrome | Chrome Certificate Transparency Policy | [open ↗](https://googlechrome.github.io/CertificateTransparency/ct_policy.html) |
+| Google Chrome | Chrome Root Program Policy, Version 1.8 | [open ↗](https://googlechrome.github.io/chromerootprogram/crp/policy/) |
 | Google Security Blog | A new path for Kyber on the web | [open ↗](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html) |
 | HTTP Archive | Web Almanac: Security chapter | [open ↗](https://almanac.httparchive.org/en/2024/security) |
 | IANA | Secure Shell (SSH) Protocol Parameters | [open ↗](https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml) |
+| IANA | TLS SignatureScheme registry | [open ↗](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml) |
 | IANA | Transport Layer Security (TLS) Parameters, file dated 5 November 2026 | [open ↗](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml) |
 | J. Schauma | Post-quantum cryptography use on the top 1M sites (monthly scans) | [open ↗](https://www.netmeister.org/blog/pqc-use-2026-09.html) |
 | K. Gopalam | Post-quantum TLS across Tranco, Umbrella and Majestic: cohort scan of 15–17 November 2026, corrected 22 November 2026 |  |
@@ -39,6 +45,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | K. Gopalam | pqdoctor 0.6.2 accuracy pass: benchmark, confirmation and reference-client results |  |
 | K. Gopalam | pqdoctor: post-quantum TLS diagnostics, version 0.4.0 | [open ↗](https://pqdoctor.com) |
 | Microsoft | ADV200011: Microsoft Guidance for Addressing Security Feature Bypass in GRUB (CVE-2020-10713) | [open ↗](https://msrc.microsoft.com/update-guide/vulnerability/ADV200011) |
+| Microsoft | Microsoft Trusted Root Program Requirements | [open ↗](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Requirements.md) |
 | Microsoft | TLS key exchange policy – Azure Front Door | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
 | Microsoft | TLS key exchange policy – Azure Front Door. Microsoft Learn, November 2026 | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
 | Microsoft | Transport Layer Security (TLS) registry settings: ServerCacheTime. Microsoft Learn | [open ↗](https://learn.microsoft.com/en-us/windows-server/security/tls/tls-registry-settings) |
@@ -49,6 +56,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | National Security Agency | The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ | [open ↗](https://media.defense.gov/) |
 | Nordic Semiconductor | nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security). | [open ↗](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html) |
 | Nordic Semiconductor | nRF5340 Product Specification. | [open ↗](https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html) |
+| OpenSSL | OpenSSL 3.5 release notes | [open ↗](https://openssl-library.org/news/openssl-3.5-notes/) |
 | OpenSSL | SSL_CTX_set1_curves(3), OpenSSL 3.5: SSL_get_negotiated_group | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/) |
 | OpenSSL | SSL_CTX_set_timeout(3) and SSL_CTX_set_options(3), OpenSSL 3.5 | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set_timeout/) |
 | OpenSSL Project | OpenSSL 3.5 release notes (ML-KEM support) | [open ↗](https://github.com/openssl/openssl/blob/openssl-3.5/CHANGES.md) |

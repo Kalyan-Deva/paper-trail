@@ -4848,8 +4848,8 @@
  },
  {
   "title": "D. Cooper et al., Internet X.509 Public Key Infrastructure Certificate and CRL Profile, RFC 5280, 2008",
-  "authors": "",
-  "venue": "",
+  "authors": "D. Cooper, S. Santesson, S. Farrell, S. Boeyen, R. Housley, W. Polk",
+  "venue": "RFC 5280, 2008",
   "year": 2008,
   "type": "standard",
   "category": null,
@@ -4860,12 +4860,12 @@
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc5280",
   "source_url": "https://www.rfc-editor.org/rfc/rfc5280",
-  "bibkey": "anon2008cooper"
+  "bibkey": "cooper2008cooper"
  },
  {
   "title": "B. Laurie, A. Langley, E. Kasper, Certificate Transparency, RFC 6962, 2013",
-  "authors": "",
-  "venue": "",
+  "authors": "B. Laurie, A. Langley, E. Kasper",
+  "venue": "RFC 6962, 2013",
   "year": 2013,
   "type": "standard",
   "category": null,
@@ -4876,7 +4876,7 @@
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc6962",
   "source_url": "https://www.rfc-editor.org/rfc/rfc6962",
-  "bibkey": "anon2013laurie"
+  "bibkey": "laurie2013laurie"
  },
  {
   "title": "B. Laurie, E. Messeri, R. Stradling, Certificate Transparency Version 2.0, RFC 9162, 2021",
@@ -4896,8 +4896,8 @@
  },
  {
   "title": "https://www.rfc-editor.org/info/rfc9881",
-  "authors": "IETF LAMPS, Internet X.509 Public Key Infrastructure: Algorithm Identifiers for the Module-Lattice-Based Digital Signature Algorithm (ML-DSA), RFC 9881, October 2025",
-  "venue": "",
+  "authors": "J. Massimo, P. Kampanakis, S. Turner, B. E. Westerbaan",
+  "venue": "RFC 9881, 2025",
   "year": 2025,
   "type": "standard",
   "category": null,
@@ -4908,7 +4908,7 @@
   "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
   "read_url": "https://www.rfc-editor.org/rfc/rfc9881.pdf",
   "source_url": "https://www.rfc-editor.org/rfc/rfc9881",
-  "bibkey": "lamps2025https"
+  "bibkey": "massimo2025https"
  },
  {
   "title": "https://www.rfc-editor.org/info/rfc9909",
@@ -4928,8 +4928,8 @@
  },
  {
   "title": "J. Chu, N. Dukkipati, Y. Cheng, M. Mathis, Increasing TCP's Initial Window, RFC 6928, 2013",
-  "authors": "",
-  "venue": "",
+  "authors": "J. Chu, N. Dukkipati, Y. Cheng, M. Mathis",
+  "venue": "RFC 6928, 2013",
   "year": 2013,
   "type": "standard",
   "category": null,
@@ -4940,7 +4940,7 @@
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc6928",
   "source_url": "https://www.rfc-editor.org/rfc/rfc6928",
-  "bibkey": "anon2013dukkipati"
+  "bibkey": "chu2013dukkipati"
  },
  {
   "title": "A. Ghedini, V. Vasiliev, TLS Certificate Compression, RFC 8879, 2020",
@@ -5043,18 +5043,754 @@
   "bibkey": "anon2026chrome"
  },
  {
-  "title": "CRYSTALS-Dilithium: a lattice-based digital signature scheme",
-  "authors": "L. Ducas et al.",
-  "venue": "IACR TCHES, 2018(1), 2018",
+  "title": "Service Identity in TLS",
+  "authors": "P. Saint-Andre, R. Salz",
+  "venue": "RFC 9525, 2023",
+  "year": 2023,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9525"
+  },
+  "file": "standards/rfc/rfc9525-Service-Identity-in-TLS.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9525.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9525",
+  "bibkey": "saintandre2023service"
+ },
+ {
+  "title": "X.509 Internet Public Key Infrastructure Online Certificate Status Protocol – OCSP",
+  "authors": "S. Santesson, M. Myers, R. Ankney, A. Malpani, S. Galperin, C. Adams",
+  "venue": "RFC 6960, 2013",
+  "year": 2013,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "6960"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc6960",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6960",
+  "bibkey": "santesson2013internet"
+ },
+ {
+  "title": "Automatic Certificate Management Environment (ACME)",
+  "authors": "R. Barnes, J. Hoffman-Andrews, D. McCarney, J. Kasten",
+  "venue": "RFC 8555, 2019",
+  "year": 2019,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8555"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8555",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8555",
+  "bibkey": "barnes2019automatic"
+ },
+ {
+  "title": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+  "authors": "S. Josefsson, I. Liusvaara",
+  "venue": "RFC 8032, 2017",
+  "year": 2017,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8032"
+  },
+  "file": "standards/rfc/rfc8032-Edwards-Curve-Digital-Signature-Algorithm-EdDSA.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8032",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8032",
+  "bibkey": "josefsson2017edwards"
+ },
+ {
+  "title": "Algorithm Identifiers for Ed25519, Ed448, X25519, and X448 for Use in the Internet X.509 Public Key Infrastructure",
+  "authors": "S. Josefsson, J. Schaad",
+  "venue": "RFC 8410, 2018",
+  "year": 2018,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8410"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8410",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8410",
+  "bibkey": "josefsson2018algorithm"
+ },
+ {
+  "title": "Elliptic Curve Cryptography Subject Public Key Information",
+  "authors": "S. Turner, D. Brown, K. Yiu, R. Housley, T. Polk",
+  "venue": "RFC 5480, 2009",
+  "year": 2009,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "5480"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc5480",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc5480",
+  "bibkey": "turner2009elliptic"
+ },
+ {
+  "title": "PKCS \\#1: RSA Cryptography Specifications Version 2.2",
+  "authors": "K. Moriarty, B. Kaliski, J. Jonsson, A. Rusch",
+  "venue": "RFC 8017, 2016",
+  "year": 2016,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8017"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8017",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8017",
+  "bibkey": "moriarty2016pkcs"
+ },
+ {
+  "title": "Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Message Specification",
+  "authors": "J. Schaad, B. Ramsdell, S. Turner",
+  "venue": "RFC 8551, 2019",
+  "year": 2019,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "8551"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc8551",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc8551",
+  "bibkey": "schaad2019secure"
+ },
+ {
+  "title": "Use of ML-DSA in TLS 1.3",
+  "authors": "T. Hollebeek, S. Schmieg, B. E. Westerbaan",
+  "venue": "Internet-Draft draft-ietf-tls-mldsa-06, in the RFC Editor queue (work in progress), 2026",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/",
+  "bibkey": "hollebeek2026ref"
+ },
+ {
+  "title": "TLS SignatureScheme registry",
+  "authors": "IANA",
+  "venue": "Transport Layer Security (TLS) Parameters, n.d",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+  "source_url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+  "bibkey": "iana2026signaturescheme"
+ },
+ {
+  "title": "TLS Trust Anchor Identifiers",
+  "authors": "D. Beck, D. Benjamin, D. O'Brien, K. Nekritz",
+  "venue": "Internet-Draft draft-ietf-tls-trust-anchor-ids-08 (work in progress), 2026",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-trust-anchor-ids/",
+  "bibkey": "beck2026trust"
+ },
+ {
+  "title": "Suppressing CA Certificates in TLS 1.3",
+  "authors": "P. Kampanakis, others",
+  "venue": "Internet-Draft draft-kampanakis-tls-scas-latest-03, expired, not adopted, 2023",
+  "year": 2023,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-kampanakis-tls-scas-latest/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-kampanakis-tls-scas-latest/",
+  "bibkey": "kampanakis2023suppressing"
+ },
+ {
+  "title": "Merkle Tree Certificates",
+  "authors": "D. Benjamin, D. O'Brien, B. E. Westerbaan, L. Valenta, F. Valsorda",
+  "venue": "Internet-Draft draft-ietf-plants-merkle-tree-certs-09, IETF PLANTS working group (work in progress), 2026",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
+  "bibkey": "benjamin2026merkle"
+ },
+ {
+  "title": "Post-quantum hybrid ECDHE-MLKEM Key Agreement for TLSv1.3",
+  "authors": "K. Kwiatkowski, P. Kampanakis, B. E. Westerbaan, D. Stebila",
+  "venue": "Internet-Draft draft-ietf-tls-ecdhe-mlkem (work in progress), n.d",
+  "year": null,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/",
+  "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/",
+  "bibkey": "kwiatkowskipost"
+ },
+ {
+  "title": "Digital Signature Standard (DSS)",
+  "authors": "National Institute of Standards, Technology",
+  "venue": "FIPS 186-5, 2023",
+  "year": 2023,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "doi": "10.6028/NIST.FIPS.186-5",
+   "fips": "186-5"
+  },
+  "file": "standards/nist/2023-Digital-Signature-Standard-DSS.pdf",
+  "file_license": "NIST publication: US government work, public domain in the US",
+  "read_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf",
+  "source_url": "https://doi.org/10.6028/NIST.FIPS.186-5",
+  "bibkey": "standards2023digital"
+ },
+ {
+  "title": "Recommendation for Key Management: Part 1 – General",
+  "authors": "E. Barker",
+  "venue": "NIST SP 800-57 Part 1 Rev. 5, 2020",
+  "year": 2020,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "doi": "10.6028/NIST.SP.800-57pt1r5",
+   "sp": "800-57pt1r5"
+  },
+  "file": "standards/nist/2020-Recommendation-for-Key-Management-Part-1-General.pdf",
+  "file_license": "NIST publication: US government work, public domain in the US",
+  "read_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+  "source_url": "https://doi.org/10.6028/NIST.SP.800-57pt1r5",
+  "bibkey": "barker2020recommendation"
+ },
+ {
+  "title": "Falcon: Fast-Fourier Lattice-based Compact Signatures over NTRU, specification v1.2",
+  "authors": "P.-A. Fouque, others",
+  "venue": "NIST PQC Round 3 submission, 2020",
+  "year": 2020,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://falcon-sign.info/falcon.pdf",
+  "source_url": "https://falcon-sign.info/falcon.pdf",
+  "bibkey": "fouque2020falcon"
+ },
+ {
+  "title": "Update on draft FIPS 206 (FN-DSA)",
+  "authors": "R. Perlner",
+  "venue": "NIST pqc-forum post, 2026",
+  "year": 2026,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "fips": "206"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/7z-y5qp-W2Y/m/a11CmUsuBQAJ",
+  "source_url": "https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/7z-y5qp-W2Y/m/a11CmUsuBQAJ",
+  "bibkey": "perlner2026update"
+ },
+ {
+  "title": "ACVP ML-DSA JSON Specification",
+  "authors": "C. Celi",
+  "venue": "draft-celi-acvp-ml-dsa, NIST ACVP, n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://pages.nist.gov/ACVP/draft-celi-acvp-ml-dsa.html",
+  "source_url": "https://pages.nist.gov/ACVP/draft-celi-acvp-ml-dsa.html",
+  "bibkey": "celiacvp"
+ },
+ {
+  "title": "CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme",
+  "authors": "L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, P. Schwabe, G. Seiler, D. Stehle",
+  "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems, 2018",
   "year": 2018,
   "type": "paper",
   "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {},
+  "ids": {
+   "doi": "10.13154/tches.v2018.i1.238-268"
+  },
   "file": "papers/01-pqc-foundations-and-quantum-threat/2018-Ducas-CRYSTALS-Dilithium-a-lattice-based-digital-signature-sc.pdf",
   "file_license": "Creative Commons licence stated in the PDF: cc-by 4.0",
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "al2018crystals"
+  "read_url": "https://ir.cwi.nl/pub/28284/28284.pdf",
+  "source_url": "https://doi.org/10.13154/tches.v2018.i1.238-268",
+  "bibkey": "ducas2018crystals"
+ },
+ {
+  "title": "Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures",
+  "authors": "V. Lyubashevsky",
+  "venue": "ASIACRYPT 2009, 2009",
+  "year": 2009,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {
+   "doi": "10.1007/978-3-642-10366-7_35"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-10366-7_35.pdf",
+  "source_url": "https://doi.org/10.1007/978-3-642-10366-7_35",
+  "bibkey": "lyubashevsky2009fiat"
+ },
+ {
+  "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+  "authors": "P. W. Shor",
+  "venue": "SIAM Journal on Computing, 1997",
+  "year": 1997,
+  "type": "paper",
+  "category": "01-pqc-foundations-and-quantum-threat",
+  "ids": {
+   "doi": "10.1137/S0097539795293172"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://arxiv.org/pdf/quant-ph/9508027",
+  "source_url": "https://doi.org/10.1137/S0097539795293172",
+  "bibkey": "shor1997polynomial"
+ },
+ {
+  "title": "Differential Fault Attacks on Deterministic Lattice Signatures",
+  "authors": "L. Groot Bruinderink, P. Pessl",
+  "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems, 2018",
+  "year": 2018,
+  "type": "paper",
+  "category": "03-pqc-on-embedded-and-iot",
+  "ids": {
+   "doi": "10.13154/tches.v2018.i3.21-43"
+  },
+  "file": "papers/03-pqc-on-embedded-and-iot/2018-Bruinderink-Differential-Fault-Attacks-on-Deterministic-Lattice-Sig.pdf",
+  "file_license": "Creative Commons licence stated in the PDF: cc-by 4.0",
+  "read_url": "https://research.tue.nl/en/publications/9ae81937-7916-4456-aec8-e2b234c1e33b",
+  "source_url": "https://doi.org/10.13154/tches.v2018.i3.21-43",
+  "bibkey": "bruinderink2018differential"
+ },
+ {
+  "title": "Profiling Side-Channel Attacks on Dilithium: A Small Bit-Fiddling Leak Breaks It All",
+  "authors": "S. Marzougui, V. Ulitzsch, M. Tibouchi, J.-P. Seifert",
+  "venue": "IACR ePrint 2022/106, 2022",
+  "year": 2022,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {
+   "eprint": "2022/106"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://eprint.iacr.org/2022/106.pdf",
+  "source_url": "https://eprint.iacr.org/2022/106",
+  "bibkey": "marzougui2022profiling"
+ },
+ {
+  "title": "Post-Quantum TLS Without Handshake Signatures",
+  "authors": "P. Schwabe, D. Stebila, T. Wiggers",
+  "venue": "ACM CCS 2020, 2020",
+  "year": 2020,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {
+   "doi": "10.1145/3372297.3423350"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://dl.acm.org/doi/pdf/10.1145/3372297.3423350",
+  "source_url": "https://doi.org/10.1145/3372297.3423350",
+  "bibkey": "schwabe2020post"
+ },
+ {
+  "title": "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates, Version 2.3.2",
+  "authors": "CA/Browser Forum",
+  "venue": "2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://cabforum.org/working-groups/server/baseline-requirements/documents/",
+  "source_url": "https://cabforum.org/working-groups/server/baseline-requirements/documents/",
+  "bibkey": "forum2026baseline"
+ },
+ {
+  "title": "Ballot SC081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods",
+  "authors": "CA/Browser Forum",
+  "venue": "2025",
+  "year": 2025,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+  "source_url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+  "bibkey": "forum2025ballot"
+ },
+ {
+  "title": "Guidelines for the Issuance and Management of Extended Validation Certificates",
+  "authors": "CA/Browser Forum",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://cabforum.org/working-groups/server/extended-validation/documents/",
+  "source_url": "https://cabforum.org/working-groups/server/extended-validation/documents/",
+  "bibkey": "forumguidelines"
+ },
+ {
+  "title": "Mozilla Root Store Policy, Version 3.1",
+  "authors": "Mozilla",
+  "venue": "2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/",
+  "source_url": "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/",
+  "bibkey": "mozilla2026mozilla"
+ },
+ {
+  "title": "CA/Application Process",
+  "authors": "Mozilla",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://wiki.mozilla.org/CA/Application_Process",
+  "source_url": "https://wiki.mozilla.org/CA/Application_Process",
+  "bibkey": "mozillaapplication"
+ },
+ {
+  "title": "Common CA Database",
+  "authors": "CCADB",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.ccadb.org/",
+  "source_url": "https://www.ccadb.org/",
+  "bibkey": "ccadbcommon"
+ },
+ {
+  "title": "Chrome Root Program Policy, Version 1.8",
+  "authors": "Google Chrome",
+  "venue": "2026",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://googlechrome.github.io/chromerootprogram/crp/policy/",
+  "source_url": "https://googlechrome.github.io/chromerootprogram/crp/policy/",
+  "bibkey": "chrome2026chrome"
+ },
+ {
+  "title": "Chrome Root Store FAQ",
+  "authors": "Chromium",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://chromium.googlesource.com/chromium/src/+/HEAD/net/data/ssl/chrome_root_store/faq.md",
+  "source_url": "https://chromium.googlesource.com/chromium/src/+/HEAD/net/data/ssl/chrome_root_store/faq.md",
+  "bibkey": "chromiumchrome"
+ },
+ {
+  "title": "Apple Root Program Policy, Version 2.0",
+  "authors": "Apple",
+  "venue": "2026",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://github.com/apple/apple-root-program/blob/main/policy.md",
+  "source_url": "https://github.com/apple/apple-root-program/blob/main/policy.md",
+  "bibkey": "apple2026apple"
+ },
+ {
+  "title": "Microsoft Trusted Root Program Requirements",
+  "authors": "Microsoft",
+  "venue": "n.d",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Requirements.md",
+  "source_url": "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Requirements.md",
+  "bibkey": "microsoftmicrosoft"
+ },
+ {
+  "title": "Chrome Certificate Transparency Policy",
+  "authors": "Google Chrome",
+  "venue": "n.d",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://googlechrome.github.io/CertificateTransparency/ct_policy.html",
+  "source_url": "https://googlechrome.github.io/CertificateTransparency/ct_policy.html",
+  "bibkey": "chromechrome"
+ },
+ {
+  "title": "Apple's Certificate Transparency Policy, Version 1.1",
+  "authors": "Apple",
+  "venue": "2026",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://github.com/apple/apple-root-program/blob/main/ct/ct-policy.md",
+  "source_url": "https://github.com/apple/apple-root-program/blob/main/ct/ct-policy.md",
+  "bibkey": "apple2026appleb"
+ },
+ {
+  "title": "CRLSets",
+  "authors": "Chromium",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.chromium.org/Home/chromium-security/crlsets/",
+  "source_url": "https://www.chromium.org/Home/chromium-security/crlsets/",
+  "bibkey": "chromiumcrlsets"
+ },
+ {
+  "title": "CRLite: Fast, private, and comprehensive certificate revocation checking in Firefox",
+  "authors": "Mozilla",
+  "venue": "Mozilla Hacks, 2025",
+  "year": 2025,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://hacks.mozilla.org/2025/08/crlite-fast-private-and-comprehensive-certificate-revocation-checking-in-firefox/",
+  "source_url": "https://hacks.mozilla.org/2025/08/crlite-fast-private-and-comprehensive-certificate-revocation-checking-in-firefox/",
+  "bibkey": "mozilla2025crlite"
+ },
+ {
+  "title": "Firefox StaticPrefList.yaml, security.pki.crlite_mode",
+  "authors": "Mozilla",
+  "venue": "n.d",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/modules/libpref/init/StaticPrefList.yaml",
+  "source_url": "https://raw.githubusercontent.com/mozilla-firefox/firefox/main/modules/libpref/init/StaticPrefList.yaml",
+  "bibkey": "mozilla2026firefox"
+ },
+ {
+  "title": "EV UI Moving to Page Info",
+  "authors": "Chromium",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md",
+  "source_url": "https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md",
+  "bibkey": "chromiummoving"
+ },
+ {
+  "title": "Ending OCSP Support in 2025",
+  "authors": "Let's Encrypt",
+  "venue": "2024",
+  "year": 2024,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://letsencrypt.org/2024/12/05/ending-ocsp/",
+  "source_url": "https://letsencrypt.org/2024/12/05/ending-ocsp/",
+  "bibkey": "encrypt2024ending"
+ },
+ {
+  "title": "Six-day and IP address certificates generally available",
+  "authors": "Let's Encrypt",
+  "venue": "2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://letsencrypt.org/2026/01/15/6day-and-ip-general-availability",
+  "source_url": "https://letsencrypt.org/2026/01/15/6day-and-ip-general-availability",
+  "bibkey": "encrypt2026address"
+ },
+ {
+  "title": "Decreasing Certificate Lifetimes to 45 Days",
+  "authors": "Let's Encrypt",
+  "venue": "2025",
+  "year": 2025,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+  "source_url": "https://letsencrypt.org/2025/12/02/from-90-to-45",
+  "bibkey": "encrypt2025decreasing"
+ },
+ {
+  "title": "Ending TLS Client Authentication Certificate Support",
+  "authors": "Let's Encrypt",
+  "venue": "2025",
+  "year": 2025,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://letsencrypt.org/2025/05/14/ending-tls-client-authentication",
+  "source_url": "https://letsencrypt.org/2025/05/14/ending-tls-client-authentication",
+  "bibkey": "encrypt2025ending"
+ },
+ {
+  "title": "Let's Encrypt's cryptographic algorithms: post-quantum and MTC plans",
+  "authors": "J. Aas",
+  "venue": "Let's Encrypt blog, 2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+  "source_url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+  "bibkey": "aas2026encrypt"
+ },
+ {
+  "title": "Cultivating a robust and efficient quantum-safe HTTPS",
+  "authors": "Chrome Secure Web, Networking Team",
+  "venue": "Google blog, 2026",
+  "year": 2026,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/",
+  "source_url": "https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/",
+  "bibkey": "web2026cultivating"
+ },
+ {
+  "title": "Building a post-quantum certificate authority with Merkle Tree Certificates",
+  "authors": "Cloudflare",
+  "venue": "Cloudflare blog, 2026",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/pq-ca-with-mtcs/",
+  "source_url": "https://blog.cloudflare.com/pq-ca-with-mtcs/",
+  "bibkey": "cloudflare2026building"
+ },
+ {
+  "title": "certifi: Python package for providing Mozilla's CA Bundle",
+  "authors": "certifi",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://pypi.org/project/certifi/",
+  "source_url": "https://pypi.org/project/certifi/",
+  "bibkey": "certificertifi"
+ },
+ {
+  "title": "The keytool Command (Java SE 25)",
+  "authors": "Oracle",
+  "venue": "n.d",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://docs.oracle.com/en/java/javase/25/docs/specs/man/keytool.html",
+  "source_url": "https://docs.oracle.com/en/java/javase/25/docs/specs/man/keytool.html",
+  "bibkey": "oraclekeytool"
+ },
+ {
+  "title": "OpenSSL 3.5 release notes",
+  "authors": "OpenSSL",
+  "venue": "n.d",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://openssl-library.org/news/openssl-3.5-notes/",
+  "source_url": "https://openssl-library.org/news/openssl-3.5-notes/",
+  "bibkey": "opensslopenssl"
  },
  {
   "title": "pqm4: Testing and benchmarking NIST PQC on ARM Cortex-M4",
@@ -5742,22 +6478,6 @@
   "bibkey": "do2026simultaneous"
  },
  {
-  "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
-  "authors": "P. W. Shor",
-  "venue": "SIAM Journal on Computing, 1997",
-  "year": 1997,
-  "type": "paper",
-  "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {
-   "doi": "10.1137/S0097539795293172"
-  },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://arxiv.org/pdf/quant-ph/9508027",
-  "source_url": "https://doi.org/10.1137/S0097539795293172",
-  "bibkey": "shor1997polynomial"
- },
- {
   "title": "A fast quantum mechanical algorithm for database search",
   "authors": "L. K. Grover",
   "venue": "ACM STOC, 1996",
@@ -5791,23 +6511,6 @@
   "bibkey": "regev2009lattices"
  },
  {
-  "title": "Recommendation for Key Management: Part 1 – General (SP 800-57 Part 1 Rev. 5)",
-  "authors": "E. Barker",
-  "venue": "NIST SP 800-57pt1r5, 2020",
-  "year": 2020,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "doi": "10.6028/NIST.SP.800-57pt1r5",
-   "sp": "800-57pt1r5"
-  },
-  "file": "standards/nist/2020-Recommendation-for-Key-Management-Part-1-General-SP-800-57-P.pdf",
-  "file_license": "NIST publication: US government work, public domain in the US",
-  "read_url": "https://doi.org/10.6028/NIST.SP.800-57pt1r5",
-  "source_url": "https://doi.org/10.6028/NIST.SP.800-57pt1r5",
-  "bibkey": "barker2020recommendation"
- },
- {
   "title": "RFC 7748: Elliptic Curves for Security",
   "authors": "A. Langley",
   "venue": "RFC 7748, 2016",
@@ -5822,22 +6525,6 @@
   "read_url": "https://www.rfc-editor.org/rfc/rfc7748",
   "source_url": "https://www.rfc-editor.org/rfc/rfc7748",
   "bibkey": "langley2016elliptic"
- },
- {
-  "title": "RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA)",
-  "authors": "S. Josefsson, I. Liusvaara",
-  "venue": "RFC 8032, 2017",
-  "year": 2017,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "8032"
-  },
-  "file": "standards/rfc/rfc8032-Edwards-Curve-Digital-Signature-Algorithm-EdDSA.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc8032",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc8032",
-  "bibkey": "josefsson2017edwards"
  },
  {
   "title": "The PQXDH Key Agreement Protocol",

@@ -19,6 +19,7 @@
 | `papers/02-pq-tls-and-protocol-migration/2026-Wickramasinghe-Mind-the-Gap-Policy-vs-Reality-in-Post-Quantum-TLS-Depl.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-Wilson-Shah-Quantifying-quantum-risk-a-measure-of-crypto-agility.pdf` | arXiv licence http://creativecommons.org/licenses/by-nc-nd/4.0/ |
 | `papers/02-pq-tls-and-protocol-migration/2026-source-HQRT-A-Hybrid-Quantum-Resistant-Resumption-Framework-fo.pdf` | Creative Commons licence stated in the PDF: cc by |
+| `papers/03-pqc-on-embedded-and-iot/2018-Bruinderink-Differential-Fault-Attacks-on-Deterministic-Lattice-Sig.pdf` | Creative Commons licence stated in the PDF: cc-by 4.0 |
 | `papers/03-pqc-on-embedded-and-iot/2025-Segatz-Efficient-Implementation-of-CRYSTALS-KYBER-Key-Encapsul.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `papers/03-pqc-on-embedded-and-iot/2026-Do-Simultaneous-Integration-of-Kyber-and-Dilithium-on-Embe.pdf` | Creative Commons licence stated in the PDF: cc-by 4.0 |
 | `papers/04-crypto-agility-and-long-term-security/2025-Hagen-Towards-a-Formal-Verification-of-Secure-Vehicle-Softwar.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
@@ -32,9 +33,10 @@
 | `papers/07-intrusion-recovery-and-provenance/2026-Chu-Rollbaccine-Herd-Immunity-against-Storage-Rollback-Atta.pdf` | Creative Commons licence stated in the PDF: creative commons attribution 4.0 |
 | `papers/09-self-healing-and-collaborative-defense/2026-Cai-Keel-A-Verified-In-Kernel-Proof-Checker-for-Proof-Carry.pdf` | arXiv licence http://creativecommons.org/licenses/by/4.0/ |
 | `standards/nist/2015-Secure-Hash-Standard-SHS.pdf` | NIST publication: US government work, public domain in the US |
-| `standards/nist/2020-Recommendation-for-Key-Management-Part-1-General-SP-800-57-P.pdf` | NIST publication: US government work, public domain in the US |
+| `standards/nist/2020-Recommendation-for-Key-Management-Part-1-General.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2020-Recommendation-for-Stateful-Hash-Based-Signature-Schemes.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2023-Advanced-Encryption-Standard-AES.pdf` | NIST publication: US government work, public domain in the US |
+| `standards/nist/2023-Digital-Signature-Standard-DSS.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2024-Module-Lattice-Based-Digital-Signature-Standard.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2024-Module-Lattice-Based-Key-Encapsulation-Mechanism-Standard.pdf` | NIST publication: US government work, public domain in the US |
 | `standards/nist/2024-Stateless-Hash-Based-Digital-Signature-Standard.pdf` | NIST publication: US government work, public domain in the US |
@@ -79,6 +81,7 @@
 | `standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9370-Multiple-Key-Exchanges-in-the-Internet-Key-Exchang.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9460-Service-Binding-and-Parameter-Specification-via-th.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9525-Service-Identity-in-TLS.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9591-The-Flexible-Round-Optimized-Schnorr-Threshold-FRO.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9846-The-Transport-Layer-Security-TLS-Protocol-Version.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9849-TLS-Encrypted-Client-Hello.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
