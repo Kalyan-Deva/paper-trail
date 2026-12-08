@@ -1511,7 +1511,7 @@
  {
   "title": "Module-Lattice-Based Digital Signature Standard",
   "authors": "National Institute of Standards and Technology",
-  "venue": "FIPS 204, August 2024",
+  "venue": "FIPS 204, 13 August 2024",
   "year": 2024,
   "type": "standard",
   "category": null,
@@ -1528,7 +1528,7 @@
  {
   "title": "Stateless Hash-Based Digital Signature Standard",
   "authors": "National Institute of Standards and Technology",
-  "venue": "FIPS 205, August 2024",
+  "venue": "FIPS 205, 13 August 2024",
   "year": 2024,
   "type": "standard",
   "category": null,
@@ -2950,9 +2950,9 @@
  },
  {
   "title": "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
-  "authors": "K. Kwiatkowski, P. Kampanakis, B. E. Westerbaan and D. Stebila",
-  "venue": "RFC 10024, IETF, August 2026 (from draft-ietf-tls-ecdhe-mlkem)",
-  "year": 2026,
+  "authors": "K. Kwiatkowski, P. Kampanakis, B. Westerbaan and D. Stebila",
+  "venue": "IETF draft-ietf-tls-ecdhe-mlkem (registered by IANA for 0x11EB–0x11ED; the pqdoctor source cites it as RFC 10024). https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/",
+  "year": null,
   "type": "standard",
   "category": null,
   "ids": {
@@ -2962,7 +2962,7 @@
   "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
   "read_url": "https://www.rfc-editor.org/rfc/rfc10024",
   "source_url": "https://www.rfc-editor.org/rfc/rfc10024",
-  "bibkey": "kwiatkowski2026post"
+  "bibkey": "kwiatkowskipost"
  },
  {
   "title": "DNS Security Introduction and Requirements",
@@ -4749,18 +4749,20 @@
   "bibkey": "wilsonshah2026quantifying"
  },
  {
-  "title": "P. W. Shor, \"Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer,\" SIAM Journal on Computing, 26(5), 1997",
-  "authors": "",
-  "venue": "",
+  "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+  "authors": "P. W. Shor",
+  "venue": "SIAM Journal on Computing, 1997",
   "year": 1997,
   "type": "paper",
   "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {},
+  "ids": {
+   "doi": "10.1137/S0097539795293172"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon1997shor"
+  "read_url": "https://arxiv.org/pdf/quant-ph/9508027",
+  "source_url": "https://doi.org/10.1137/S0097539795293172",
+  "bibkey": "shor1997polynomial"
  },
  {
   "title": "https://falcon-sign.info/",
@@ -4805,37 +4807,41 @@
   "bibkey": "anon2022national"
  },
  {
-  "title": "L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, P. Schwabe, G. Seiler, D. Stehle, \"CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme,\" IACR TCHES, 2018(1)",
-  "authors": "",
-  "venue": "",
+  "title": "CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme",
+  "authors": "L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, P. Schwabe, G. Seiler, D. Stehle",
+  "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems, 2018",
   "year": 2018,
   "type": "paper",
   "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon2018ducas"
+  "ids": {
+   "doi": "10.13154/tches.v2018.i1.238-268"
+  },
+  "file": "papers/01-pqc-foundations-and-quantum-threat/2018-Ducas-CRYSTALS-Dilithium-a-lattice-based-digital-signature-sc.pdf",
+  "file_license": "Creative Commons licence stated in the PDF: cc-by 4.0",
+  "read_url": "https://ir.cwi.nl/pub/28284/28284.pdf",
+  "source_url": "https://doi.org/10.13154/tches.v2018.i1.238-268",
+  "bibkey": "ducas2018crystals"
  },
  {
-  "title": "V. Lyubashevsky, \"Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures,\" ASIACRYPT 2009, LNCS 5912",
-  "authors": "",
-  "venue": "",
+  "title": "Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures",
+  "authors": "V. Lyubashevsky",
+  "venue": "ASIACRYPT 2009, 2009",
   "year": 2009,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1007/978-3-642-10366-7_35"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon2009lyubashevsky"
+  "read_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-10366-7_35.pdf",
+  "source_url": "https://doi.org/10.1007/978-3-642-10366-7_35",
+  "bibkey": "lyubashevsky2009fiat"
  },
  {
-  "title": "D. J. Bernstein, A. Hulsing, S. Kolbl, R. Niederhagen, J. Rijneveld, P. Schwabe, \"The SPHINCS^+ Signature Framework,\" ACM CCS 2019",
-  "authors": "",
-  "venue": "",
+  "title": "The SPHINCS^+ Signature Framework",
+  "authors": "D. J. Bernstein, A. Hulsing, S. Kolbl, R. Niederhagen, J. Rijneveld, P. Schwabe",
+  "venue": "ACM CCS 2019",
   "year": 2019,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -4844,7 +4850,7 @@
   "file_license": null,
   "read_url": "",
   "source_url": "",
-  "bibkey": "anon2019bernstein"
+  "bibkey": "bernstein2019sphincs"
  },
  {
   "title": "D. Cooper et al., Internet X.509 Public Key Infrastructure Certificate and CRL Profile, RFC 5280, 2008",
@@ -4928,8 +4934,8 @@
  },
  {
   "title": "J. Chu, N. Dukkipati, Y. Cheng, M. Mathis, Increasing TCP's Initial Window, RFC 6928, 2013",
-  "authors": "J. Chu, N. Dukkipati, Y. Cheng, M. Mathis",
-  "venue": "RFC 6928, 2013",
+  "authors": "J. Chu, N. Dukkipati, Y. Cheng and M. Mathis",
+  "venue": "RFC 6928, IETF, 2013. https://www.rfc-editor.org/rfc/rfc6928",
   "year": 2013,
   "type": "standard",
   "category": null,
@@ -4944,8 +4950,8 @@
  },
  {
   "title": "A. Ghedini, V. Vasiliev, TLS Certificate Compression, RFC 8879, 2020",
-  "authors": "A. Ghedini, V. Vasiliev",
-  "venue": "RFC 8879, 2020",
+  "authors": "A. Ghedini and V. Vasiliev",
+  "venue": "RFC 8879, IETF, 2020. https://www.rfc-editor.org/rfc/rfc8879",
   "year": 2020,
   "type": "standard",
   "category": null,
@@ -4959,9 +4965,9 @@
   "bibkey": "ghedini2020ghedini"
  },
  {
-  "title": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
-  "authors": "B. Westerbaan, \"Sizing Up Post-Quantum Signatures,\" Cloudflare blog, November 2021",
-  "venue": "",
+  "title": "Sizing Up Post-Quantum Signatures",
+  "authors": "B. Westerbaan",
+  "venue": "Cloudflare blog, November 2021. https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
   "year": 2021,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
@@ -4970,7 +4976,7 @@
   "file_license": null,
   "read_url": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
   "source_url": "https://blog.cloudflare.com/sizing-up-post-quantum-signatures/",
-  "bibkey": "westerbaan2021https"
+  "bibkey": "westerbaan2021sizing"
  },
  {
   "title": "https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/",
@@ -5001,18 +5007,20 @@
   "bibkey": "tlshttps"
  },
  {
-  "title": "P. Schwabe, D. Stebila, T. Wiggers, \"Post-Quantum TLS Without Handshake Signatures,\" ACM CCS 2020",
-  "authors": "",
-  "venue": "",
+  "title": "Post-Quantum TLS Without Handshake Signatures",
+  "authors": "P. Schwabe, D. Stebila, T. Wiggers",
+  "venue": "ACM CCS 2020, 2020",
   "year": 2020,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1145/3372297.3423350"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "anon2020schwabe"
+  "read_url": "https://dl.acm.org/doi/pdf/10.1145/3372297.3423350",
+  "source_url": "https://doi.org/10.1145/3372297.3423350",
+  "bibkey": "schwabe2020post"
  },
  {
   "title": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
@@ -5027,20 +5035,6 @@
   "read_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
   "source_url": "https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/",
   "bibkey": "benjamin2026https"
- },
- {
-  "title": "Chrome Security Team, \"Keeping HTTPS Connections Safe in Chrome,\" Google, 3 December 2026",
-  "authors": "",
-  "venue": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "year": 2026,
-  "type": "paper",
-  "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "source_url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-  "bibkey": "anon2026chrome"
  },
  {
   "title": "Service Identity in TLS",
@@ -5252,7 +5246,7 @@
   "file_license": null,
   "read_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/",
   "source_url": "https://datatracker.ietf.org/doc/draft-ietf-tls-ecdhe-mlkem/",
-  "bibkey": "kwiatkowskipost"
+  "bibkey": "kwiatkowskipostb"
  },
  {
   "title": "Digital Signature Standard (DSS)",
@@ -5333,54 +5327,6 @@
   "bibkey": "celiacvp"
  },
  {
-  "title": "CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme",
-  "authors": "L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, P. Schwabe, G. Seiler, D. Stehle",
-  "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems, 2018",
-  "year": 2018,
-  "type": "paper",
-  "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {
-   "doi": "10.13154/tches.v2018.i1.238-268"
-  },
-  "file": "papers/01-pqc-foundations-and-quantum-threat/2018-Ducas-CRYSTALS-Dilithium-a-lattice-based-digital-signature-sc.pdf",
-  "file_license": "Creative Commons licence stated in the PDF: cc-by 4.0",
-  "read_url": "https://ir.cwi.nl/pub/28284/28284.pdf",
-  "source_url": "https://doi.org/10.13154/tches.v2018.i1.238-268",
-  "bibkey": "ducas2018crystals"
- },
- {
-  "title": "Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures",
-  "authors": "V. Lyubashevsky",
-  "venue": "ASIACRYPT 2009, 2009",
-  "year": 2009,
-  "type": "paper",
-  "category": "06-internet-measurement-and-web-pki",
-  "ids": {
-   "doi": "10.1007/978-3-642-10366-7_35"
-  },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://link.springer.com/content/pdf/10.1007%2F978-3-642-10366-7_35.pdf",
-  "source_url": "https://doi.org/10.1007/978-3-642-10366-7_35",
-  "bibkey": "lyubashevsky2009fiat"
- },
- {
-  "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
-  "authors": "P. W. Shor",
-  "venue": "SIAM Journal on Computing, 1997",
-  "year": 1997,
-  "type": "paper",
-  "category": "01-pqc-foundations-and-quantum-threat",
-  "ids": {
-   "doi": "10.1137/S0097539795293172"
-  },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://arxiv.org/pdf/quant-ph/9508027",
-  "source_url": "https://doi.org/10.1137/S0097539795293172",
-  "bibkey": "shor1997polynomial"
- },
- {
   "title": "Differential Fault Attacks on Deterministic Lattice Signatures",
   "authors": "L. Groot Bruinderink, P. Pessl",
   "venue": "IACR Transactions on Cryptographic Hardware and Embedded Systems, 2018",
@@ -5411,22 +5357,6 @@
   "read_url": "https://eprint.iacr.org/2022/106.pdf",
   "source_url": "https://eprint.iacr.org/2022/106",
   "bibkey": "marzougui2022profiling"
- },
- {
-  "title": "Post-Quantum TLS Without Handshake Signatures",
-  "authors": "P. Schwabe, D. Stebila, T. Wiggers",
-  "venue": "ACM CCS 2020, 2020",
-  "year": 2020,
-  "type": "paper",
-  "category": "06-internet-measurement-and-web-pki",
-  "ids": {
-   "doi": "10.1145/3372297.3423350"
-  },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://dl.acm.org/doi/pdf/10.1145/3372297.3423350",
-  "source_url": "https://doi.org/10.1145/3372297.3423350",
-  "bibkey": "schwabe2020post"
  },
  {
   "title": "Baseline Requirements for the Issuance and Management of Publicly-Trusted TLS Server Certificates, Version 2.3.2",
@@ -5793,6 +5723,248 @@
   "bibkey": "opensslopenssl"
  },
  {
+  "title": "The Datagram Transport Layer Security (DTLS) Protocol Version 1.3",
+  "authors": "E. Rescorla, H. Tschofenig and N. Modadugu",
+  "venue": "RFC 9147, IETF, 2022. https://www.rfc-editor.org/rfc/rfc9147",
+  "year": 2022,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9147"
+  },
+  "file": "standards/rfc/rfc9147-The-Datagram-Transport-Layer-Security-DTLS-Protoco.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9147.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9147",
+  "bibkey": "rescorla2022datagram"
+ },
+ {
+  "title": "SMTP Service Extension for Secure SMTP over Transport Layer Security",
+  "authors": "P. Hoffman",
+  "venue": "RFC 3207, IETF, February 2002",
+  "year": 2002,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "3207"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc3207",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc3207",
+  "bibkey": "hoffman2002smtp"
+ },
+ {
+  "title": "JSON Web Token (JWT)",
+  "authors": "M. Jones, J. Bradley and N. Sakimura",
+  "venue": "RFC 7519, IETF, May 2015",
+  "year": 2015,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "7519"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc7519",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc7519",
+  "bibkey": "jones2015json"
+ },
+ {
+  "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0",
+  "authors": "OASIS",
+  "venue": "OASIS Standard, March 2020",
+  "year": 2020,
+  "type": "standard",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "oasis2020static"
+ },
+ {
+  "title": "CycloneDX: Cryptography Bill of Materials (CBOM)",
+  "authors": "OWASP Foundation",
+  "venue": "",
+  "year": null,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://cyclonedx.org/capabilities/cbom/",
+  "source_url": "https://cyclonedx.org/capabilities/cbom/",
+  "bibkey": "foundationcyclonedx"
+ },
+ {
+  "title": "Workers runtime API: TCP sockets",
+  "authors": "Cloudflare",
+  "venue": "",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://developers.cloudflare.com/workers/runtime-apis/tcp-sockets/",
+  "source_url": "https://developers.cloudflare.com/workers/runtime-apis/tcp-sockets/",
+  "bibkey": "cloudflareworkers"
+ },
+ {
+  "title": "Minisign: a dead simple tool to sign files and verify signatures",
+  "authors": "F. Denis",
+  "venue": "",
+  "year": null,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://jedisct1.github.io/minisign/",
+  "source_url": "https://jedisct1.github.io/minisign/",
+  "bibkey": "denisminisign"
+ },
+ {
+  "title": "HTTP Datagrams and the Capsule Protocol",
+  "authors": "D. Schinazi and L. Pardue",
+  "venue": "RFC 9297, IETF, August 2022",
+  "year": 2022,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9297"
+  },
+  "file": "standards/rfc/rfc9297-HTTP-Datagrams-and-the-Capsule-Protocol.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9297.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9297",
+  "bibkey": "schinazi2022http"
+ },
+ {
+  "title": "Proxying UDP in HTTP",
+  "authors": "D. Schinazi",
+  "venue": "RFC 9298, IETF, August 2022",
+  "year": 2022,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "9298"
+  },
+  "file": "standards/rfc/rfc9298-Proxying-UDP-in-HTTP.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc9298.pdf",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc9298",
+  "bibkey": "schinazi2022proxying"
+ },
+ {
+  "title": "Algorithms for quantum computation: discrete logarithms and factoring",
+  "authors": "P. W. Shor",
+  "venue": "Proc.\\ 35th Annual Symposium on Foundations of Computer Science (FOCS), IEEE, 1994",
+  "year": 1994,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "shor1994algorithms"
+ },
+ {
+  "title": "Elliptic Curves for Security",
+  "authors": "A. Langley, M. Hamburg and S. Turner",
+  "venue": "RFC 7748, IETF, 2016. https://www.rfc-editor.org/rfc/rfc7748",
+  "year": 2016,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "7748"
+  },
+  "file": "standards/rfc/rfc7748-Elliptic-Curves-for-Security.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc7748",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc7748",
+  "bibkey": "langley2016elliptic"
+ },
+ {
+  "title": "Negotiated Finite Field Diffie-Hellman Ephemeral Parameters for Transport Layer Security (TLS)",
+  "authors": "D. Gillmor",
+  "venue": "RFC 7919, IETF, 2016. https://www.rfc-editor.org/rfc/rfc7919",
+  "year": 2016,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "7919"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc7919",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc7919",
+  "bibkey": "gillmor2016negotiated"
+ },
+ {
+  "title": "A Transport Layer Security (TLS) ClientHello Padding Extension",
+  "authors": "A. Langley",
+  "venue": "RFC 7685, IETF, 2015. https://www.rfc-editor.org/rfc/rfc7685",
+  "year": 2015,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "7685"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc7685",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc7685",
+  "bibkey": "langley2015transport"
+ },
+ {
+  "title": "HMAC-based Extract-and-Expand Key Derivation Function (HKDF)",
+  "authors": "H. Krawczyk and P. Eronen",
+  "venue": "RFC 5869, IETF, 2010. https://www.rfc-editor.org/rfc/rfc5869",
+  "year": 2010,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "5869"
+  },
+  "file": "standards/rfc/rfc5869-HMAC-based-Extract-and-Expand-Key-Derivation-Funct.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc5869",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc5869",
+  "bibkey": "krawczyk2010hmac"
+ },
+ {
+  "title": "The budgeted maximum coverage problem",
+  "authors": "S. Khuller, A. Moss and J. Naor",
+  "venue": "Information Processing Letters 70(1), 1999",
+  "year": 1999,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "khuller1999budgeted"
+ },
+ {
+  "title": "Cost-effective outbreak detection in networks",
+  "authors": "J. Leskovec, A. Krause, C. Guestrin, C. Faloutsos, J. VanBriesen and N. Glance",
+  "venue": "Proc.\\ ACM SIGKDD, 2007",
+  "year": 2007,
+  "type": "paper",
+  "category": "02-pq-tls-and-protocol-migration",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "leskovec2007cost"
+ },
+ {
   "title": "pqm4: Testing and benchmarking NIST PQC on ARM Cortex-M4",
   "authors": "M. J. Kannwischer, J. Rijneveld, P. Schwabe and K. Stoffelen",
   "venue": "Second NIST PQC Standardization Conference, 2019",
@@ -5907,22 +6079,6 @@
   "read_url": "https://arm-software.github.io/psa-api/crypto/1.3/ext-pqc/",
   "source_url": "https://arm-software.github.io/psa-api/crypto/1.3/ext-pqc/",
   "bibkey": "ltd2025certified"
- },
- {
-  "title": "HMAC-based Extract-and-Expand Key Derivation Function (HKDF)",
-  "authors": "H. Krawczyk and P. Eronen",
-  "venue": "IETF RFC 5869, 2010",
-  "year": 2010,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "5869"
-  },
-  "file": "standards/rfc/rfc5869-HMAC-based-Extract-and-Expand-Key-Derivation-Funct.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc5869",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc5869",
-  "bibkey": "krawczyk2010hmac"
  },
  {
   "title": "pyca/cryptography.",
@@ -6509,22 +6665,6 @@
   "read_url": "https://arxiv.org/pdf/2401.03703",
   "source_url": "https://doi.org/10.1145/1568318.1568324",
   "bibkey": "regev2009lattices"
- },
- {
-  "title": "RFC 7748: Elliptic Curves for Security",
-  "authors": "A. Langley",
-  "venue": "RFC 7748, 2016",
-  "year": 2016,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "7748"
-  },
-  "file": "standards/rfc/rfc7748-Elliptic-Curves-for-Security.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc7748",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc7748",
-  "bibkey": "langley2016elliptic"
  },
  {
   "title": "The PQXDH Key Agreement Protocol",

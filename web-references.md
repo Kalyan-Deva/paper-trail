@@ -22,6 +22,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Post-quantum authentication to origins (ML-DSA) | [open ↗](https://blog.cloudflare.com/post-quantum-authentication-to-origins/) |
 | Cloudflare | Post-quantum cryptography is still safe | [open ↗](https://blog.cloudflare.com/pq-is-still-safe/) |
 | Cloudflare | Radar: origin post-quantum, key transparency and ASPA | [open ↗](https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/) |
+| Cloudflare | Workers runtime API: TCP sockets | [open ↗](https://developers.cloudflare.com/workers/runtime-apis/tcp-sockets/) |
 | Espressif Systems | ESP-IDF Programming Guide: Configuration options reference | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html) |
 | Espressif Systems | ESP-IDF Programming Guide: Fatal Errors | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html) |
 | Espressif Systems | ESP-IDF Programming Guide: FreeRTOS (IDF) | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html) |

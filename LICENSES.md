@@ -77,7 +77,10 @@
 | `standards/rfc/rfc9001-Using-TLS-to-Secure-QUIC.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9019-A-Firmware-Update-Architecture-for-Internet-of-Thi.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9113-HTTP2.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9147-The-Datagram-Transport-Layer-Security-DTLS-Protoco.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9162-B-Laurie-E-Messeri-R-Stradling-Certificate-Transpa.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9297-HTTP-Datagrams-and-the-Capsule-Protocol.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9298-Proxying-UDP-in-HTTP.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9370-Multiple-Key-Exchanges-in-the-Internet-Key-Exchang.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9460-Service-Binding-and-Parameter-Specification-via-th.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
