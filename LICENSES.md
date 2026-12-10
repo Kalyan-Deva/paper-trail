@@ -58,6 +58,7 @@
 | `standards/rfc/rfc5903-Elliptic-Curve-Groups-modulo-a-Prime-ECP-Groups-fo.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc6797-HTTP-Strict-Transport-Security-HSTS.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc6979-Deterministic-Usage-of-the-Digital-Signature-Algor.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc7519-JSON-Web-Token-JWT.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc7696-Guidelines-for-Cryptographic-Algorithm-Agility-and.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc7748-Elliptic-Curves-for-Security.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc7858-Specification-for-DNS-over-Transport-Layer-Securit.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
@@ -71,6 +72,7 @@
 | `standards/rfc/rfc8439-ChaCha20-and-Poly1305-for-IETF-Protocols.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8484-DNS-Queries-over-HTTPS-DoH.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8554-Leighton-Micali-Hash-Based-Signatures.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc8555-Automatic-Certificate-Management-Environment-ACME.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8879-A-Ghedini-V-Vasiliev-TLS-Certificate-Compression-R.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc8996-Deprecating-TLS-10-and-TLS-11.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9000-QUIC-A-UDP-Based-Multiplexed-and-Secure-Transport.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |

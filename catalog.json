@@ -4427,7 +4427,7 @@
  {
   "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
   "authors": "C. Gidney",
-  "venue": "arXiv:2505.15917, May 2025",
+  "venue": "arXiv:2505.15917, May 2025. https://arxiv.org/abs/2505.15917",
   "year": 2025,
   "type": "paper",
   "category": "01-pqc-foundations-and-quantum-threat",
@@ -4845,11 +4845,13 @@
   "year": 2019,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1145/3319535.3363229"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
+  "read_url": "https://dl.acm.org/doi/pdf/10.1145/3319535.3363229",
+  "source_url": "https://doi.org/10.1145/3319535.3363229",
   "bibkey": "bernstein2019sphincs"
  },
  {
@@ -5060,12 +5062,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "6960"
+   "rfc": "6960",
+   "doi": "10.17487/rfc2560"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc6960",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc6960",
+  "source_url": "https://doi.org/10.17487/rfc2560",
   "bibkey": "santesson2013internet"
  },
  {
@@ -5076,12 +5079,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "8555"
+   "rfc": "8555",
+   "doi": "10.17487/rfc8555"
   },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://www.rfc-editor.org/rfc/rfc8555",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc8555",
+  "file": "standards/rfc/rfc8555-Automatic-Certificate-Management-Environment-ACME.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "http://csrc.nist.gov/publications/fips/fips180-4/fips-180-4.pdf",
+  "source_url": "https://doi.org/10.17487/rfc8555",
   "bibkey": "barnes2019automatic"
  },
  {
@@ -5108,12 +5112,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "8410"
+   "rfc": "8410",
+   "doi": "10.17487/rfc8410"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc8410",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc8410",
+  "source_url": "https://doi.org/10.17487/rfc8410",
   "bibkey": "josefsson2018algorithm"
  },
  {
@@ -5124,12 +5129,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "5480"
+   "rfc": "5480",
+   "doi": "10.17487/rfc5480"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc5480",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc5480",
+  "source_url": "https://doi.org/10.17487/rfc5480",
   "bibkey": "turner2009elliptic"
  },
  {
@@ -5350,12 +5356,13 @@
   "type": "paper",
   "category": "06-internet-measurement-and-web-pki",
   "ids": {
-   "eprint": "2022/106"
+   "eprint": "2022/106",
+   "doi": "10.1007/978-3-031-58411-4_1"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://eprint.iacr.org/2022/106.pdf",
-  "source_url": "https://eprint.iacr.org/2022/106",
+  "source_url": "https://doi.org/10.1007/978-3-031-58411-4_1",
   "bibkey": "marzougui2022profiling"
  },
  {
@@ -5762,12 +5769,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "7519"
+   "rfc": "7519",
+   "doi": "10.17487/rfc7519"
   },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://www.rfc-editor.org/rfc/rfc7519",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc7519",
+  "file": "standards/rfc/rfc7519-JSON-Web-Token-JWT.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "http://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf",
+  "source_url": "https://doi.org/10.17487/rfc7519",
   "bibkey": "jones2015json"
  },
  {
@@ -5979,8 +5987,22 @@
   "bibkey": "kannwischer2019testing"
  },
  {
+  "title": "benchmarks.md",
+  "authors": "mupq/pqm4",
+  "venue": "(speed and stack results on the NUCLEO-L4R5ZI), GitHub, commit b1a9fd1, 19 Oct. 2026",
+  "year": 2026,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://github.com/mupq/pqm4",
+  "source_url": "https://github.com/mupq/pqm4",
+  "bibkey": "mupqpqm2026benchmarks"
+ },
+ {
   "title": "Faster Kyber and Dilithium on the Cortex-M4",
-  "authors": "A. Abdulrahman, V. Hwang, M. J. Kannwischer and D. Sprenkels",
+  "authors": "A. Abdulrahman, V. Hwang, M. J. Kannwischer, and D. Sprenkels",
   "venue": "in Proc. ACNS, 2022",
   "year": 2022,
   "type": "paper",
@@ -5995,62 +6017,20 @@
   "bibkey": "abdulrahman2022faster"
  },
  {
-  "title": "IEEE Standard for Low-Rate Wireless Networks",
-  "authors": "IEEE",
-  "venue": "IEEE Std 802.15.4-2020, 2020",
-  "year": 2020,
-  "type": "standard",
-  "category": null,
+  "title": "Improving software quality in cryptography standardization projects",
+  "authors": "M. J. Kannwischer, P. Schwabe, D. Stebila and T. Wiggers",
+  "venue": "in Proc. IEEE EuroS&P Workshops, 2022 (PQClean)",
+  "year": 2022,
+  "type": "paper",
+  "category": "03-pqc-on-embedded-and-iot",
   "ids": {
-   "doi": "10.1109/ieeestd.2020.9144691"
+   "doi": "10.1109/eurospw55150.2022.00010"
   },
   "file": null,
   "file_license": null,
-  "read_url": "https://doi.org/10.1109/ieeestd.2020.9144691",
-  "source_url": "https://doi.org/10.1109/ieeestd.2020.9144691",
-  "bibkey": "ieee2020ieee"
- },
- {
-  "title": "nRF5340 Product Specification.",
-  "authors": "Nordic Semiconductor",
-  "venue": "",
-  "year": null,
-  "type": "web",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html",
-  "source_url": "https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html",
-  "bibkey": "semiconductorproduct"
- },
- {
-  "title": "Arm TrustZone CryptoCell-312 Technical Reference Manual",
-  "authors": "Arm Ltd.",
-  "venue": "Arm 100774",
-  "year": null,
-  "type": "web",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://developer.arm.com/documentation/100774/",
-  "source_url": "https://developer.arm.com/documentation/100774/",
-  "bibkey": "ltdtrustzone"
- },
- {
-  "title": "nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security).",
-  "authors": "Nordic Semiconductor",
-  "venue": "",
-  "year": null,
-  "type": "web",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html",
-  "source_url": "https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html",
-  "bibkey": "semiconductorconnect"
+  "read_url": "https://repository.ubn.ru.nl//bitstream/handle/2066/286004/286004.pdf",
+  "source_url": "https://doi.org/10.1109/eurospw55150.2022.00010",
+  "bibkey": "kannwischer2022improving"
  },
  {
   "title": "PSA Certified Crypto API",
@@ -6081,6 +6061,141 @@
   "bibkey": "ltd2025certified"
  },
  {
+  "title": "nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security).",
+  "authors": "Nordic Semiconductor",
+  "venue": "",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html",
+  "source_url": "https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html",
+  "bibkey": "semiconductorconnect"
+ },
+ {
+  "title": "Arm TrustZone CryptoCell-312 Technical Reference Manual",
+  "authors": "Arm Ltd.",
+  "venue": "Arm 100774",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://developer.arm.com/documentation/100774/",
+  "source_url": "https://developer.arm.com/documentation/100774/",
+  "bibkey": "ltdtrustzone"
+ },
+ {
+  "title": "ESP32 Technical Reference Manual.",
+  "authors": "Espressif Systems",
+  "venue": "(chapters on the RSA, SHA and AES accelerators)",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf",
+  "source_url": "https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf",
+  "bibkey": "systemstechnical"
+ },
+ {
+  "title": "ESP-IDF Programming Guide: Mbed TLS and hardware acceleration.",
+  "authors": "Espressif Systems",
+  "venue": "",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html",
+  "source_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html",
+  "bibkey": "systemsprogramming"
+ },
+ {
+  "title": "Mbed TLS.",
+  "authors": "Trusted Firmware",
+  "venue": "https://github.com/Mbed-TLS/mbedtls",
+  "year": null,
+  "type": "paper",
+  "category": "03-pqc-on-embedded-and-iot",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://github.com/Mbed-TLS/mbedtls",
+  "source_url": "https://github.com/Mbed-TLS/mbedtls",
+  "bibkey": "firmwarembed"
+ },
+ {
+  "title": "Secure hash standard (SHS)",
+  "authors": "National Institute of Standards and Technology",
+  "venue": "FIPS 180-4, 2015. https://doi.org/10.6028/NIST.FIPS.180-4",
+  "year": 2015,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "doi": "10.6028/NIST.FIPS.180-4",
+   "fips": "180-4"
+  },
+  "file": "standards/nist/2015-Secure-Hash-Standard-SHS.pdf",
+  "file_license": "NIST publication: US government work, public domain in the US",
+  "read_url": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "source_url": "https://doi.org/10.6028/NIST.FIPS.180-4",
+  "bibkey": "standards2015secure"
+ },
+ {
+  "title": "Identifiers and test vectors for HMAC-SHA-224, HMAC-SHA-256, HMAC-SHA-384, and HMAC-SHA-512",
+  "authors": "M. Nystrom",
+  "venue": "IETF RFC 4231, 2005. https://www.rfc-editor.org/rfc/rfc4231",
+  "year": 2005,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "4231"
+  },
+  "file": "standards/rfc/rfc4231-Identifiers-and-Test-Vectors-for-HMAC-SHA-224-HMAC.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc4231",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc4231",
+  "bibkey": "nystrom2005identifiers"
+ },
+ {
+  "title": "Elliptic curve groups modulo a prime (ECP groups) for IKE and IKEv2",
+  "authors": "D. Fu and J. Solinas",
+  "venue": "IETF RFC 5903, 2010. https://www.rfc-editor.org/rfc/rfc5903",
+  "year": 2010,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "5903"
+  },
+  "file": "standards/rfc/rfc5903-Elliptic-Curve-Groups-modulo-a-Prime-ECP-Groups-fo.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc5903",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc5903",
+  "bibkey": "fu2010elliptic"
+ },
+ {
+  "title": "Deterministic usage of the digital signature algorithm (DSA) and elliptic curve digital signature algorithm (ECDSA)",
+  "authors": "T. Pornin",
+  "venue": "IETF RFC 6979, 2013. https://www.rfc-editor.org/rfc/rfc6979",
+  "year": 2013,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "6979"
+  },
+  "file": "standards/rfc/rfc6979-Deterministic-Usage-of-the-Digital-Signature-Algor.txt",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "https://www.rfc-editor.org/rfc/rfc6979",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc6979",
+  "bibkey": "pornin2013deterministic"
+ },
+ {
   "title": "pyca/cryptography.",
   "authors": "Python Cryptographic Authority",
   "venue": "",
@@ -6109,57 +6224,25 @@
   "bibkey": "popekyber"
  },
  {
-  "title": "Secure Hash Standard (SHS)",
-  "authors": "National Institute of Standards and Technology",
-  "venue": "FIPS 180-4, 2015",
-  "year": 2015,
+  "title": "IEEE standard for low-rate wireless networks",
+  "authors": "IEEE",
+  "venue": "IEEE Std 802.15.4-2020, 2020",
+  "year": 2020,
   "type": "standard",
   "category": null,
   "ids": {
-   "fips": "180-4"
+   "doi": "10.1109/ieeestd.2020.9144691"
   },
-  "file": "standards/nist/2015-Secure-Hash-Standard-SHS.pdf",
-  "file_license": "NIST publication: US government work, public domain in the US",
-  "read_url": "",
-  "source_url": "",
-  "bibkey": "standards2015secure"
+  "file": null,
+  "file_license": null,
+  "read_url": "https://doi.org/10.1109/ieeestd.2020.9144691",
+  "source_url": "https://doi.org/10.1109/ieeestd.2020.9144691",
+  "bibkey": "ieee2020ieee"
  },
  {
-  "title": "Identifiers and Test Vectors for HMAC-SHA-224, HMAC-SHA-256, HMAC-SHA-384, and HMAC-SHA-512",
-  "authors": "M. Nystrom",
-  "venue": "IETF RFC 4231, 2005",
-  "year": 2005,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "4231"
-  },
-  "file": "standards/rfc/rfc4231-Identifiers-and-Test-Vectors-for-HMAC-SHA-224-HMAC.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc4231",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc4231",
-  "bibkey": "nystrom2005identifiers"
- },
- {
-  "title": "Elliptic Curve Groups modulo a Prime (ECP Groups) for IKE and IKEv2",
-  "authors": "D. Fu and J. Solinas",
-  "venue": "IETF RFC 5903, 2010",
-  "year": 2010,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "5903"
-  },
-  "file": "standards/rfc/rfc5903-Elliptic-Curve-Groups-modulo-a-Prime-ECP-Groups-fo.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc5903",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc5903",
-  "bibkey": "fu2010elliptic"
- },
- {
-  "title": "Transmission of IPv6 Packets over IEEE 802.15.4 Networks",
-  "authors": "G. Montenegro, N. Kushalnagar, J. Hui and D. Culler",
-  "venue": "IETF RFC 4944, 2007",
+  "title": "Transmission of IPv6 packets over IEEE 802.15.4 networks",
+  "authors": "G. Montenegro, N. Kushalnagar, J. Hui, and D. Culler",
+  "venue": "IETF RFC 4944, 2007. https://www.rfc-editor.org/rfc/rfc4944",
   "year": 2007,
   "type": "standard",
   "category": null,
@@ -6173,34 +6256,18 @@
   "bibkey": "montenegro2007transmission"
  },
  {
-  "title": "benchmarks.md",
-  "authors": "mupq/pqm4",
-  "venue": "(speed and stack results on the NUCLEO-L4R5ZI), GitHub, commit b1a9fd1, 19 Oct. 2026",
-  "year": 2026,
+  "title": "nRF5340 Product Specification.",
+  "authors": "Nordic Semiconductor",
+  "venue": "",
+  "year": null,
   "type": "web",
   "category": null,
   "ids": {},
   "file": null,
   "file_license": null,
-  "read_url": "https://github.com/mupq/pqm4/blob/master/benchmarks.md",
-  "source_url": "https://github.com/mupq/pqm4/blob/master/benchmarks.md",
-  "bibkey": "mupqpqm2026benchmarks"
- },
- {
-  "title": "Deterministic Usage of the Digital Signature Algorithm (DSA) and Elliptic Curve Digital Signature Algorithm (ECDSA)",
-  "authors": "T. Pornin",
-  "venue": "IETF RFC 6979, 2013",
-  "year": 2013,
-  "type": "standard",
-  "category": null,
-  "ids": {
-   "rfc": "6979"
-  },
-  "file": "standards/rfc/rfc6979-Deterministic-Usage-of-the-Digital-Signature-Algor.txt",
-  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
-  "read_url": "https://www.rfc-editor.org/rfc/rfc6979",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc6979",
-  "bibkey": "pornin2013deterministic"
+  "read_url": "https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html",
+  "source_url": "https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html",
+  "bibkey": "semiconductorproduct"
  },
  {
   "title": "pqm4: Benchmarking NIST Additional Post-Quantum Signature Schemes on Microcontrollers",
@@ -6395,20 +6462,6 @@
   "bibkey": "systemsseries"
  },
  {
-  "title": "ESP32 Technical Reference Manual",
-  "authors": "Espressif Systems",
-  "venue": "(chapters on the RSA, SHA and AES accelerators)",
-  "year": null,
-  "type": "web",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf",
-  "source_url": "https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf",
-  "bibkey": "systemstechnical"
- },
- {
   "title": "ESP32-WROVER-E & ESP32-WROVER-IE Datasheet.",
   "authors": "Espressif Systems",
   "venue": "",
@@ -6423,20 +6476,6 @@
   "bibkey": "systemswrover"
  },
  {
-  "title": "ESP-IDF Programming Guide: Mbed TLS and hardware acceleration.",
-  "authors": "Espressif Systems",
-  "venue": "",
-  "year": null,
-  "type": "web",
-  "category": null,
-  "ids": {},
-  "file": null,
-  "file_license": null,
-  "read_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html",
-  "source_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html",
-  "bibkey": "systemsprogramming"
- },
- {
   "title": "ESP-IDF Programming Guide: Configuration options reference",
   "authors": "Espressif Systems",
   "venue": "(CONFIG_ESP_MAIN_TASK_STACK_SIZE, default 3,584 bytes)",
@@ -6449,22 +6488,6 @@
   "read_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html",
   "source_url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html",
   "bibkey": "systemsprogrammingb"
- },
- {
-  "title": "Improving Software Quality in Cryptography Standardization Projects",
-  "authors": "M. J. Kannwischer, P. Schwabe, D. Stebila and T. Wiggers",
-  "venue": "in Proc. IEEE EuroS&P Workshops, 2022 (PQClean)",
-  "year": 2022,
-  "type": "paper",
-  "category": "03-pqc-on-embedded-and-iot",
-  "ids": {
-   "doi": "10.1109/eurospw55150.2022.00010"
-  },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://repository.ubn.ru.nl//bitstream/handle/2066/286004/286004.pdf",
-  "source_url": "https://doi.org/10.1109/eurospw55150.2022.00010",
-  "bibkey": "kannwischer2022improving"
  },
  {
   "title": "User Datagram Protocol",

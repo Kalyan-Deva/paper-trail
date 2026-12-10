@@ -28,7 +28,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Espressif Systems | ESP-IDF Programming Guide: FreeRTOS (IDF) | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html) |
 | Espressif Systems | ESP-IDF Programming Guide: Mbed TLS and hardware acceleration. | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html) |
 | Espressif Systems | ESP32 Series Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf) |
-| Espressif Systems | ESP32 Technical Reference Manual | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) |
+| Espressif Systems | ESP32 Technical Reference Manual. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) |
 | Espressif Systems | ESP32-WROVER-E & ESP32-WROVER-IE Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf) |
 | F5 Labs | 2026 State of PQC on the Web | [open ↗](https://www.f5.com/labs/articles/2026-state-of-pqc-on-the-web) |
 | G. Pope | kyber-py | [open ↗](https://github.com/GiacomoPope) |
@@ -74,7 +74,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Signal | The PQXDH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/pqxdh/) |
 | Signal | The X3DH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/x3dh/) |
 | mupq/pqm4 | README | [open ↗](https://github.com/mupq/pqm4) |
-| mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4/blob/master/benchmarks.md) |
+| mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4) |
 |  | NIST pqc-forum, discussion thread on the ML-DSA signing failure rate (discussion, secondhand). |  |
 |  | National Security Agency, Commercial National Security Algorithm Suite 2.0, 2022 |  |
 |  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed). |  |
