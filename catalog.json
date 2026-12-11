@@ -5753,12 +5753,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "3207"
+   "rfc": "3207",
+   "doi": "10.17487/rfc3207"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc3207",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc3207",
+  "source_url": "https://doi.org/10.17487/rfc3207",
   "bibkey": "hoffman2002smtp"
  },
  {
@@ -5873,11 +5874,13 @@
   "year": 1994,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1109/sfcs.1994.365700"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
+  "read_url": "https://doi.org/10.1109/sfcs.1994.365700",
+  "source_url": "https://doi.org/10.1109/sfcs.1994.365700",
   "bibkey": "shor1994algorithms"
  },
  {
@@ -5904,12 +5907,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "7919"
+   "rfc": "7919",
+   "doi": "10.17487/rfc7919"
   },
-  "file": null,
-  "file_license": null,
-  "read_url": "https://www.rfc-editor.org/rfc/rfc7919",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc7919",
+  "file": "standards/rfc/rfc7919-Negotiated-Finite-Field-Diffie-Hellman-Ephemeral-P.pdf",
+  "file_license": "IETF Trust: RFCs may be copied and distributed unchanged",
+  "read_url": "http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r4.pdf",
+  "source_url": "https://doi.org/10.17487/rfc7919",
   "bibkey": "gillmor2016negotiated"
  },
  {
@@ -5920,12 +5924,13 @@
   "type": "standard",
   "category": null,
   "ids": {
-   "rfc": "7685"
+   "rfc": "7685",
+   "doi": "10.17487/rfc7685"
   },
   "file": null,
   "file_license": null,
   "read_url": "https://www.rfc-editor.org/rfc/rfc7685",
-  "source_url": "https://www.rfc-editor.org/rfc/rfc7685",
+  "source_url": "https://doi.org/10.17487/rfc7685",
   "bibkey": "langley2015transport"
  },
  {
@@ -5951,11 +5956,13 @@
   "year": 1999,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1016/s0020-0190(99)00031-9"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
+  "read_url": "https://doi.org/10.1016/s0020-0190(99)00031-9",
+  "source_url": "https://doi.org/10.1016/s0020-0190(99)00031-9",
   "bibkey": "khuller1999budgeted"
  },
  {
@@ -5965,11 +5972,13 @@
   "year": 2007,
   "type": "paper",
   "category": "02-pq-tls-and-protocol-migration",
-  "ids": {},
+  "ids": {
+   "doi": "10.1145/1281192.1281239"
+  },
   "file": null,
   "file_license": null,
-  "read_url": "",
-  "source_url": "",
+  "read_url": "https://dl.acm.org/doi/pdf/10.1145/1281192.1281239",
+  "source_url": "https://doi.org/10.1145/1281192.1281239",
   "bibkey": "leskovec2007cost"
  },
  {
@@ -6254,6 +6263,250 @@
   "read_url": "https://www.rfc-editor.org/rfc/rfc4944",
   "source_url": "https://www.rfc-editor.org/rfc/rfc4944",
   "bibkey": "montenegro2007transmission"
+ },
+ {
+  "title": "Project Honey Pot: Distributed system for identifying spammers and spambots",
+  "authors": "Project Honey Pot",
+  "venue": "https://www.projecthoneypot.org/",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.projecthoneypot.org/",
+  "source_url": "https://www.projecthoneypot.org/",
+  "bibkey": "potproject"
+ },
+ {
+  "title": "http:BL API specification",
+  "authors": "Project Honey Pot",
+  "venue": "https://www.projecthoneypot.org/httpbl_api.php",
+  "year": null,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.projecthoneypot.org/httpbl_api.php",
+  "source_url": "https://www.projecthoneypot.org/httpbl_api.php",
+  "bibkey": "pothttp"
+ },
+ {
+  "title": "Domain Names – Implementation and Specification",
+  "authors": "P. Mockapetris",
+  "venue": "RFC 1035, IETF, November 1987. https://www.rfc-editor.org/rfc/rfc1035",
+  "year": 1987,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "1035"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc1035",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc1035",
+  "bibkey": "mockapetris1987domain"
+ },
+ {
+  "title": "Operation of Anycast Services",
+  "authors": "J. Abley and K. Lindqvist",
+  "venue": "RFC 4786, IETF, December 2006. https://www.rfc-editor.org/rfc/rfc4786",
+  "year": 2006,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "4786"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc4786",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc4786",
+  "bibkey": "abley2006operation"
+ },
+ {
+  "title": "TCP SYN Flooding Attacks and Common Mitigations",
+  "authors": "W. Eddy",
+  "venue": "RFC 4987, IETF, August 2007. https://www.rfc-editor.org/rfc/rfc4987",
+  "year": 2007,
+  "type": "standard",
+  "category": null,
+  "ids": {
+   "rfc": "4987"
+  },
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.rfc-editor.org/rfc/rfc4987",
+  "source_url": "https://www.rfc-editor.org/rfc/rfc4987",
+  "bibkey": "eddy2007flooding"
+ },
+ {
+  "title": "Controlling the Assault of Non-Solicited Pornography And Marketing (CAN-SPAM) Act of 2003",
+  "authors": "United States Congress",
+  "venue": "Public Law 108-187",
+  "year": 2003,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "",
+  "source_url": "",
+  "bibkey": "congress2003controlling"
+ },
+ {
+  "title": "Our Story",
+  "authors": "Cloudflare",
+  "venue": "https://www.cloudflare.com/our-story/",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.cloudflare.com/our-story/",
+  "source_url": "https://www.cloudflare.com/our-story/",
+  "bibkey": "cloudflarestory"
+ },
+ {
+  "title": "Cloudflare historical timeline",
+  "authors": "Cloudflare",
+  "venue": "https://timeline.www.cloudflare.com/",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://timeline.www.cloudflare.com/",
+  "source_url": "https://timeline.www.cloudflare.com/",
+  "bibkey": "cloudflarecloudflareb"
+ },
+ {
+  "title": "Today's System-Wide Upgrade",
+  "authors": "M. Prince",
+  "venue": "The Cloudflare Blog, 11 January 2013. https://blog.cloudflare.com/todays-system-wide-upgrade/",
+  "year": 2013,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/todays-system-wide-upgrade/",
+  "source_url": "https://blog.cloudflare.com/todays-system-wide-upgrade/",
+  "bibkey": "prince2013today"
+ },
+ {
+  "title": "USA expansion",
+  "authors": "Cloudflare",
+  "venue": "The Cloudflare Blog. https://blog.cloudflare.com/usa-expansion/",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/usa-expansion/",
+  "source_url": "https://blog.cloudflare.com/usa-expansion/",
+  "bibkey": "cloudflareexpansion"
+ },
+ {
+  "title": "CloudFlare Launches at TechCrunch Disrupt",
+  "authors": "Cloudflare",
+  "venue": "Press release, 27 September 2010. https://www.cloudflare.com/press/press-releases/2010/cloudflare-launches-at-techcrunch-disrupt/",
+  "year": 2010,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.cloudflare.com/press/press-releases/2010/cloudflare-launches-at-techcrunch-disrupt/",
+  "source_url": "https://www.cloudflare.com/press/press-releases/2010/cloudflare-launches-at-techcrunch-disrupt/",
+  "bibkey": "cloudflare2010cloudflare"
+ },
+ {
+  "title": "Annual Report on Form 10-K for fiscal year 2022",
+  "authors": "Cloudflare, Inc",
+  "venue": "US SEC, 2023. https://www.sec.gov/Archives/edgar/data/1477333/000147733323000017/cloud-20221231.htm",
+  "year": 2023,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733323000017/cloud-20221231.htm",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733323000017/cloud-20221231.htm",
+  "bibkey": "cloudflare2023annual"
+ },
+ {
+  "title": "Form S-1 Registration Statement",
+  "authors": "Cloudflare, Inc",
+  "venue": "US SEC, August 2019. https://www.sec.gov/Archives/edgar/data/1477333/000119312519222176/d735023ds1.htm",
+  "year": 2019,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://www.sec.gov/Archives/edgar/data/1477333/000119312519222176/d735023ds1.htm",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000119312519222176/d735023ds1.htm",
+  "bibkey": "cloudflare2019form"
+ },
+ {
+  "title": "Founders' letter",
+  "authors": "M. Prince and M. Zatlyn",
+  "venue": "The Cloudflare Blog, 13 September 2019. https://blog.cloudflare.com/founders-letter/",
+  "year": 2019,
+  "type": "paper",
+  "category": "06-internet-measurement-and-web-pki",
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/founders-letter/",
+  "source_url": "https://blog.cloudflare.com/founders-letter/",
+  "bibkey": "prince2019founders"
+ },
+ {
+  "title": "Happy Birthday, CloudFlare (second anniversary)",
+  "authors": "Cloudflare",
+  "venue": "The Cloudflare Blog, 27 September 2012. https://blog.cloudflare.com/happy-birthday-cloudflare/",
+  "year": 2012,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/happy-birthday-cloudflare/",
+  "source_url": "https://blog.cloudflare.com/happy-birthday-cloudflare/",
+  "bibkey": "cloudflare2012happy"
+ },
+ {
+  "title": "Everything Starts Somewhere",
+  "authors": "Cloudflare",
+  "venue": "The Cloudflare Blog, 14 June 2011. https://blog.cloudflare.com/everything-starts-somewhere/",
+  "year": 2011,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/everything-starts-somewhere/",
+  "source_url": "https://blog.cloudflare.com/everything-starts-somewhere/",
+  "bibkey": "cloudflare2011everything"
+ },
+ {
+  "title": "The Cloudflare Blog",
+  "authors": "Cloudflare",
+  "venue": "https://blog.cloudflare.com/",
+  "year": null,
+  "type": "web",
+  "category": null,
+  "ids": {},
+  "file": null,
+  "file_license": null,
+  "read_url": "https://blog.cloudflare.com/",
+  "source_url": "https://blog.cloudflare.com/",
+  "bibkey": "cloudflarecloudflarec"
  },
  {
   "title": "nRF5340 Product Specification.",
@@ -7061,7 +7314,7 @@
   "file_license": null,
   "read_url": "https://radar.cloudflare.com/post-quantum",
   "source_url": "https://radar.cloudflare.com/post-quantum",
-  "bibkey": "cloudflarecloudflareb"
+  "bibkey": "cloudflarecloudflared"
  },
  {
   "title": "A new path for Kyber on the web",
