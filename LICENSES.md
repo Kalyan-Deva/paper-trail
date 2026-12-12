@@ -47,6 +47,7 @@
 | `standards/rfc/rfc10024-Post-Quantum-Traditional-PQT-Hybrid-Key-Agreement.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc10042-Post-QuantumTraditional-Hybrid-Key-Exchange-with-t.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc10073-Composite-ML-DSA-for-Use-in-X509-Public-Key-Infras.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc2616-Hypertext-Transfer-Protocol-HTTP11.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc4033-DNS-Security-Introduction-and-Requirements.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc4035-Protocol-Modifications-for-the-DNS-Security-Extens.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc4231-Identifiers-and-Test-Vectors-for-HMAC-SHA-224-HMAC.txt` | IETF Trust: RFCs may be copied and distributed unchanged |
@@ -79,13 +80,17 @@
 | `standards/rfc/rfc9000-QUIC-A-UDP-Based-Multiplexed-and-Secure-Transport.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9001-Using-TLS-to-Secure-QUIC.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9019-A-Firmware-Update-Architecture-for-Internet-of-Thi.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9111-HTTP-Caching.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9113-HTTP2.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9147-The-Datagram-Transport-Layer-Security-DTLS-Protoco.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9162-B-Laurie-E-Messeri-R-Stradling-Certificate-Transpa.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9230-Oblivious-DNS-over-HTTPS.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9297-HTTP-Datagrams-and-the-Capsule-Protocol.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9298-Proxying-UDP-in-HTTP.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9334-Remote-ATtestation-procedureS-RATS-Architecture.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9345-Delegated-Credentials-for-TLS-and-DTLS.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9370-Multiple-Key-Exchanges-in-the-Internet-Key-Exchang.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
+| `standards/rfc/rfc9458-Oblivious-HTTP.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9460-Service-Binding-and-Parameter-Specification-via-th.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9525-Service-Identity-in-TLS.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
 | `standards/rfc/rfc9591-The-Flexible-Round-Optimized-Schnorr-Threshold-FRO.pdf` | IETF Trust: RFCs may be copied and distributed unchanged |
