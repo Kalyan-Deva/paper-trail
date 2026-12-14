@@ -4,6 +4,11 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 
 | Source | Title | Link |
 |---|---|---|
+| Akamai | Early Data (0-RTT). Adaptive Media Delivery documentation | [open ↗](https://techdocs.akamai.com/adaptive-media-delivery/docs/early-data-0-rtt) |
+| Amazon Web Services | Amazon API Gateway quotas for configuring and running a WebSocket API | [open ↗](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-execution-service-websocket-limits-table.html) |
+| Amazon Web Services | Edit attributes for your Application Load Balancer. Elastic Load Balancing documentation | [open ↗](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-load-balancer-attributes.html) |
+| Amazon Web Services | Security policies for your Application Load Balancer. Elastic Load Balancing documentation | [open ↗](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html) |
+| Amazon Web Services | s2n-tls api/s2n.h: session-state, ticket-key and keying-material lifetimes | [open ↗](https://github.com/aws/s2n-tls/blob/main/api/s2n.h) |
 | Android Open Source Project | Verified Boot: Rollback Protection | [open ↗](https://source.android.com/docs/security/features/verifiedboot) |
 | Apple | Apple Root Program Policy, Version 2.0 | [open ↗](https://github.com/apple/apple-root-program/blob/main/policy.md) |
 | Apple | Apple's Certificate Transparency Policy, Version 1.1 | [open ↗](https://github.com/apple/apple-root-program/blob/main/ct/ct-policy.md) |
@@ -11,6 +16,8 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Arm Ltd. | Arm TrustZone CryptoCell-312 Technical Reference Manual | [open ↗](https://developer.arm.com/documentation/100774/) |
 | Arm Ltd. | PSA Certified Crypto API | [open ↗](https://arm-software.github.io/psa-api/crypto/) |
 | Arm Ltd. | PSA Certified Crypto API 1.3 PQC Extension | [open ↗](https://arm-software.github.io/psa-api/crypto/1.3/ext-pqc/) |
+| B. Wooldridge | HikariCP: configuration (maxLifetime) | [open ↗](https://github.com/brettwooldridge/HikariCP) |
+| BoringSSL | include/openssl/ssl.h: session, PSK-DHE and authentication timeouts; ticket-key rotation | [open ↗](https://boringssl.googlesource.com/boringssl/+/HEAD/include/openssl/ssl.h) |
 | CloudFlare | CloudFlare Sees Explosive Growth in 2013: Passes 1.5 Million Customers, Revenue Up 450%, Network Capacity Quadrupled | [open ↗](https://rss.globenewswire.com/news-release/2013/12/17/923496/0/en/CloudFlare-Sees-Explosive-Growth-in-2013-Passes-1-5-Million-Customers-Revenue-Up-450-Network-Capacity-Quadrupled.html) |
 | CloudFlare | Fidelity, Google, Microsoft, Baidu, and Qualcomm Back CloudFlare to Help Build a Better Internet | [open ↗](https://www.cloudflare.com/press/press-releases/2015/fidelity-google-microsoft-baidu-and-qualcomm-back-cloudflare-to-help-build/) |
 | Cloudflare | 1.1.1.1 frequently asked questions: does 1.1.1.1 send EDNS Client Subnet header? | [open ↗](https://developers.cloudflare.com/1.1.1.1/faq/) |
@@ -43,7 +50,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Announcing Cloudflare K2: serverless event streams | [open ↗](https://blog.cloudflare.com/cloudflare-k2-streams/) |
 | Cloudflare | Announcing Cloudflare's Data Loss Prevention platform | [open ↗](https://blog.cloudflare.com/data-loss-prevention/) |
 | Cloudflare | Announcing Firewall Rules | [open ↗](https://blog.cloudflare.com/announcing-firewall-rules/) |
-| Cloudflare | Announcing Universal DNSSEC | [open ↗](https://blog.cloudflare.com/introducing-universal-dnssec/) |
 | Cloudflare | Announcing the Results of the 1.1.1.1 Public DNS Resolver Privacy Examination | [open ↗](https://blog.cloudflare.com/announcing-the-results-of-the-1-1-1-1-public-dns-resolver-privacy-examination/) |
 | Cloudflare | Announcing workers.dev | [open ↗](https://blog.cloudflare.com/announcing-workers-dev/) |
 | Cloudflare | Answering the Critical Question: Can You Get Private SSL Keys Using Heartbleed? | [open ↗](https://blog.cloudflare.com/answering-the-critical-question-can-you-get-private-ssl-keys-using-heartbleed/) |
@@ -52,7 +58,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Argo Tunnels that live forever | [open ↗](https://blog.cloudflare.com/argo-tunnels-that-live-forever/) |
 | Cloudflare | Argo Tunnels: Spread the Load | [open ↗](https://blog.cloudflare.com/argo-tunnels-spread-the-load/) |
 | Cloudflare | Automate an isolated browser instance with just a few lines of code (Workers Browser Rendering API) | [open ↗](https://blog.cloudflare.com/introducing-workers-browser-rendering-api/) |
-| Cloudflare | Automatic Key Exchange: faster, post-quantum secure origin handshakes | [open ↗](https://blog.cloudflare.com/automatic-key-exchange-for-origins/) |
 | Cloudflare | BGP leaks and cryptocurrencies | [open ↗](https://blog.cloudflare.com/bgp-leaks-and-crypto-currencies/) |
 | Cloudflare | Birthday Week 2019 wrap-up | [open ↗](https://blog.cloudflare.com/birthday-week-2019-wrap-up) |
 | Cloudflare | Birthday Week 2025 wrap-up | [open ↗](https://blog.cloudflare.com/birthday-week-2025-wrap-up/) |
@@ -83,6 +88,7 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Cloudflare 1.1.1.1 incident on June 27, 2024 | [open ↗](https://blog.cloudflare.com/cloudflare-1111-incident-on-june-27-2024/) |
 | Cloudflare | Cloudflare 2014 review | [open ↗](https://blog.cloudflare.com/cloudflare-2014-review/) |
 | Cloudflare | Cloudflare Access: Now teams of any size can turn off their VPN | [open ↗](https://blog.cloudflare.com/cloudflare-access-now-teams-of-any-size-can-turn-off-their-vpn/) |
+| Cloudflare | Cloudflare Acquires Astro to Accelerate the Future of High-Performance Web Development | [open ↗](https://www.cloudflare.com/press/press-releases/2026/cloudflare-acquires-astro-to-accelerate-the-future-of-high-performance-web-development/) |
 | Cloudflare | Cloudflare Acquires Astro to Accelerate the Future of High-Performance Web Development (press release, Business Wire) | [open ↗](https://www.businesswire.com/news/home/20260116386991/en/Cloudflare-Acquires-Astro-to-Accelerate-the-Future-of-High-Performance-Web-Development) |
 | Cloudflare | Cloudflare Acquires Eager to Reimagine Apps | [open ↗](https://blog.cloudflare.com/cloudflare-acquires-eager/) |
 | Cloudflare | Cloudflare Acquires Neumob to Supercharge the Network Experience End-to-End | [open ↗](https://www.cloudflare.com/press/press-releases/2017/cloudflare-acquires-neumob-to-supercharge-the-network-experience-end-to-end/) |
@@ -90,7 +96,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Cloudflare Acquires S2 Systems Corporation for Next-Gen Browser Isolation | [open ↗](https://www.cloudflare.com/en-au/press/press-releases/2020/cloudflare-acquires-s2-systems-corporation-for-next-gen-browser-isolation/) |
 | Cloudflare | Cloudflare Acquires Vectrix to Help Businesses Gain Visibility and Control of Their Applications | [open ↗](https://www.cloudflare.com/press/press-releases/2022/cloudflare-acquires-vectrix/) |
 | Cloudflare | Cloudflare Acquires VoidZero to Build the Future of the AI-Native Web | [open ↗](https://www.nasdaq.com/press-release/cloudflare-acquires-voidzero-build-future-ai-native-web-2026-06-04) |
-| Cloudflare | Cloudflare Acquires VoidZero to Build the Future of the AI-Native Web (press release) | [open ↗](https://www.nasdaq.com/press-release/cloudflare-acquires-voidzero-build-future-ai-native-web-2026-06-04) |
 | Cloudflare | Cloudflare Aims to Hire 1,111 Interns in 2026 to Help Train the Next Generation of Technology Leaders | [open ↗](https://www.cloudflare.com/press/press-releases/2025/cloudflare-aims-to-hire-1111-interns-in-2026-to-help-train-the-next-gen/) |
 | Cloudflare | Cloudflare Announces Cloudflare One, a Platform to Connect and Secure Companies and Remote Teams Anywhere, On Any Device | [open ↗](https://www.cloudflare.com/en-ca/press/press-releases/2020/cloudflare-announces-cloudflare-one-a-platform-to-connect-and-secure/) |
 | Cloudflare | Cloudflare Announces Cloudflare Pages, Brings Next Generation Website Development Platform to Businesses and Developers (press release) | [open ↗](https://www.cloudflare.com/en-gb/press/press-releases/2020/cloudflare-announces-cloudflare-pages/) |
@@ -126,7 +131,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Cloudflare One for Data Protection | [open ↗](https://blog.cloudflare.com/cloudflare-one-data-protection-announcement/) |
 | Cloudflare | Cloudflare Partners with Tencent Cloud to Further Expand Bandwidth Alliance (press release) | [open ↗](https://www.cloudflare.com/pt-br/press-releases/2019/cloudflare-partners-with-tencent-cloud-to-further-expand-bandwidth-alliance) |
 | Cloudflare | Cloudflare Publishes Top Internet Trends for 2025 | [open ↗](https://www.cloudflare.com/press/press-releases/2025/cloudflare-publishes-top-internet-trends-for-2025) |
-| Cloudflare | Cloudflare Radar: post-quantum adoption | [open ↗](https://radar.cloudflare.com/post-quantum) |
 | Cloudflare | Cloudflare Radar: post-quantum encryption adoption | [open ↗](https://radar.cloudflare.com/adoption-and-usage) |
 | Cloudflare | Cloudflare Raises \$150M and Adds to Board of Directors | [open ↗](https://www.cloudflare.com/press/press-releases/2019/cloudflare-raises-usd150m-and-adds-to-board-of-directors/) |
 | Cloudflare | Cloudflare Rate Limiting –- Insight, Control, and Mitigation against Layer 7 DDoS Attacks | [open ↗](https://blog.cloudflare.com/rate-limiting/) |
@@ -167,8 +171,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Cloudflare's Athenian Project expands internationally | [open ↗](https://blog.cloudflare.com/cloudflares-athenian-project-expands-internationally) |
 | Cloudflare | Cloudflare's Gen X: Servers for an Accelerated Future | [open ↗](https://blog.cloudflare.com/cloudflares-gen-x-servers-for-an-accelerated-future/) |
 | Cloudflare | Cloudflare's RPKI Toolkit | [open ↗](https://blog.cloudflare.com/cloudflares-rpki-toolkit/) |
-| Cloudflare | Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | [open ↗](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) |
-| Cloudflare | Cloudflare's post-quantum roadmap | [open ↗](https://blog.cloudflare.com/post-quantum-roadmap/) |
 | Cloudflare | Code Everywhere: Why We Built Cloudflare Workers | [open ↗](https://blog.cloudflare.com/code-everywhere-cloudflare-workers/) |
 | Cloudflare | Code Orange: Fail Small is complete | [open ↗](https://blog.cloudflare.com/code-orange-fail-small-complete/) |
 | Cloudflare | Containers are available in public beta for simple, global, and programmable compute | [open ↗](https://blog.cloudflare.com/containers-are-available-in-public-beta-for-simple-global-and-programmable/) |
@@ -246,7 +248,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Introducing Polish: Automatic Image Optimization | [open ↗](https://blog.cloudflare.com/introducing-polish-automatic-image-optimizati/) |
 | Cloudflare | Introducing Quicksilver: Configuration Distribution at Internet Scale | [open ↗](https://blog.cloudflare.com/introducing-quicksilver-configuration-distribution-at-internet-scale/) |
 | Cloudflare | Introducing Regional Services | [open ↗](https://blog.cloudflare.com/introducing-regional-services/) |
-| Cloudflare | Introducing Super Bot Fight Mode | [open ↗](https://blog.cloudflare.com/super-bot-fight-mode/) |
 | Cloudflare | Introducing Transform Rules, with URL rewriting at the edge | [open ↗](https://blog.cloudflare.com/introducing-transform-rules-with-url-rewriting-at-the-edge/) |
 | Cloudflare | Introducing WARP for Desktop and Cloudflare for Teams | [open ↗](https://blog.cloudflare.com/warp-for-desktop/) |
 | Cloudflare | Introducing Workers KV Instant –- powered by Quicksilver | [open ↗](https://blog.cloudflare.com/workers-kv-instant/) |
@@ -254,7 +255,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Introducing workerd: the Open Source Workers runtime | [open ↗](https://blog.cloudflare.com/workerd-open-source-workers-runtime/) |
 | Cloudflare | Introducing: I'm Under Attack Mode | [open ↗](https://blog.cloudflare.com/introducing-im-under-attack-mode/) |
 | Cloudflare | Is BGP Safe Yet? | [open ↗](https://blog.cloudflare.com/is-bgp-safe-yet-rpki-routing-security-initiative/) |
-| Cloudflare | Is your domain post-quantum? (post-quantum visibility) | [open ↗](https://blog.cloudflare.com/post-quantum-visibility/) |
 | Cloudflare | Keyless delegation (developer documentation) | [open ↗](https://developers.cloudflare.com/ssl/keyless-ssl/reference/keyless-delegation/) |
 | Cloudflare | L4Drop: XDP DDoS Mitigations | [open ↗](https://blog.cloudflare.com/l4drop-xdp-ebpf-based-ddos-mitigations/) |
 | Cloudflare | Launching Cloudflare's Gen 13 servers | [open ↗](https://blog.cloudflare.com/gen13-launch/) |
@@ -280,7 +280,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Network performance update: Birthday Week 2023 | [open ↗](https://blog.cloudflare.com/network-performance-update-birthday-week-2023/) |
 | Cloudflare | Network performance update: Birthday Week 2025 | [open ↗](https://blog.cloudflare.com/network-performance-update-birthday-week-2025/) |
 | Cloudflare | Network performance update: Developer Week 2025 | [open ↗](https://blog.cloudflare.com/network-performance-update-developer-week-2025/) |
-| Cloudflare | New Cloudflare WAF announcement | [open ↗](https://blog.cloudflare.com/new-cloudflare-waf/) |
 | Cloudflare | New Workers pricing –- never pay to wait on I/O again | [open ↗](https://blog.cloudflare.com/workers-pricing-scale-to-zero/) |
 | Cloudflare | New standards for a faster and more private Internet | [open ↗](https://blog.cloudflare.com/new-standards/) |
 | Cloudflare | Nine years of Project Galileo and how the last year has changed it | [open ↗](https://blog.cloudflare.com/nine-years-of-project-galileo-and-how-the-last-year-has-changed-it/) |
@@ -305,7 +304,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | R2 Data Catalog: Managed Apache Iceberg tables with zero egress fees | [open ↗](https://blog.cloudflare.com/r2-data-catalog-public-beta/) |
 | Cloudflare | R2 adds event notifications, support for migrations from Google Cloud Storage, and an infrequent access storage tier | [open ↗](https://blog.cloudflare.com/r2-events-gcs-migration-infrequent-access/) |
 | Cloudflare | RPKI –- The required cryptographic upgrade to BGP routing | [open ↗](https://blog.cloudflare.com/rpki/) |
-| Cloudflare | Radar: origin post-quantum, key transparency and ASPA | [open ↗](https://blog.cloudflare.com/radar-origin-pq-key-transparency-aspa/) |
 | Cloudflare | Railgun in the Real World | [open ↗](https://blog.cloudflare.com/railgun-in-the-real-world/) |
 | Cloudflare | Railgun v5 Has Landed | [open ↗](https://blog.cloudflare.com/railgun-v5-has-landed/) |
 | Cloudflare | Reduce origin load, save on cloud egress fees, and maximize cache hits with Cache Reserve | [open ↗](https://blog.cloudflare.com/cache-reserve-open-beta/) |
@@ -347,7 +345,6 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare | Tiered Cache Smart Topology | [open ↗](https://blog.cloudflare.com/tiered-cache-smart-topology/) |
 | Cloudflare | Today's Outage Post Mortem | [open ↗](https://blog.cloudflare.com/todays-outage-post-mortem-82515/) |
 | Cloudflare | Trapping misbehaving bots in an AI Labyrinth | [open ↗](https://blog.cloudflare.com/ai-labyrinth/) |
-| Cloudflare | Tunnel for everyone | [open ↗](https://blog.cloudflare.com/tunnel-for-everyone/) |
 | Cloudflare | USA expansion | [open ↗](https://blog.cloudflare.com/usa-expansion/) |
 | Cloudflare | Understanding end user-connectivity and performance with Digital Experience Monitoring, now available in beta | [open ↗](https://blog.cloudflare.com/digital-experience-monitoring-beta/) |
 | Cloudflare | Unimog –- Cloudflare's edge load balancer | [open ↗](https://blog.cloudflare.com/unimog-cloudflares-edge-load-balancer/) |
@@ -453,11 +450,9 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Cloudflare blog | The TLS Post-Quantum Experiment | [open ↗](https://blog.cloudflare.com/the-tls-post-quantum-experiment/) |
 | Cloudflare blog | The evolution of Cloudflare Radar | [open ↗](https://blog.cloudflare.com/evolution-of-cloudflare-radar/) |
 | Cloudflare blog | The post-quantum future of web privacy | [open ↗](https://blog.cloudflare.com/vole-mole/) |
-| Cloudflare blog | The state of the post-quantum Internet in 2025 | [open ↗](https://blog.cloudflare.com/pq-2025/) |
 | Cloudflare blog | Using AI to chart a course for our post-quantum migration | [open ↗](https://blog.cloudflare.com/ai-driven-cryptography-discovery/) |
 | Cloudflare blog | Web3 gateways now generally available | [open ↗](https://blog.cloudflare.com/ea-web3-gateways/) |
 | Cloudflare blog | Workers tracing now in open beta | [open ↗](https://blog.cloudflare.com/workers-tracing-now-in-open-beta/) |
-| Cloudflare blog | iCloud Private Relay: information for Cloudflare customers | [open ↗](https://blog.cloudflare.com/icloud-private-relay/) |
 | Cloudflare, Inc | Annual Report on Form 10-K for fiscal year 2022 | [open ↗](https://www.sec.gov/Archives/edgar/data/1477333/000147733323000017/cloud-20221231.htm) |
 | Cloudflare, Inc | Annual Report on Form 10-K for fiscal year 2025 | [open ↗](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm) |
 | Cloudflare, Inc | Cloudflare Announces Third Quarter 2026 Financial Results | [open ↗](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm) |
@@ -467,57 +462,68 @@ Specification pages, vendor documentation, blogs and datasets. Links only.
 | Espressif Systems | ESP-IDF Programming Guide: Configuration options reference | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/kconfig-reference.html) |
 | Espressif Systems | ESP-IDF Programming Guide: Fatal Errors | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/fatal-errors.html) |
 | Espressif Systems | ESP-IDF Programming Guide: FreeRTOS (IDF) | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html) |
-| Espressif Systems | ESP-IDF Programming Guide: Mbed TLS and hardware acceleration. | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html) |
-| Espressif Systems | ESP32 Series Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf) |
-| Espressif Systems | ESP32 Technical Reference Manual. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) |
-| Espressif Systems | ESP32-WROVER-E & ESP32-WROVER-IE Datasheet. | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf) |
+| Espressif Systems | ESP-IDF Programming Guide: Mbed TLS and hardware acceleration | [open ↗](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/protocols/mbedtls.html) |
+| Espressif Systems | ESP32 Series Datasheet | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf) |
+| Espressif Systems | ESP32 Technical Reference Manual | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32_technical_reference_manual_en.pdf) |
+| Espressif Systems | ESP32-WROVER-E & ESP32-WROVER-IE Datasheet | [open ↗](https://www.espressif.com/sites/default/files/documentation/esp32-wrover-e_esp32-wrover-ie_datasheet_en.pdf) |
 | F5 Labs | 2026 State of PQC on the Web | [open ↗](https://www.f5.com/labs/articles/2026-state-of-pqc-on-the-web) |
 | G. Pope | kyber-py | [open ↗](https://github.com/GiacomoPope) |
+| GnuTLS | Session resumption. GnuTLS manual; lib/gnutls_int.h | [open ↗](https://www.gnutls.org/manual/html_node/Session-resumption.html) |
 | Google | Google Public DNS: EDNS Client Subnet (ECS) guidelines | [open ↗](https://developers.google.com/speed/public-dns/docs/ecs) |
 | Google Chrome | Chrome Certificate Transparency Policy | [open ↗](https://googlechrome.github.io/CertificateTransparency/ct_policy.html) |
 | Google Chrome | Chrome Root Program Policy, Version 1.8 | [open ↗](https://googlechrome.github.io/chromerootprogram/crp/policy/) |
 | Google Security Blog | A new path for Kyber on the web | [open ↗](https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html) |
 | HTTP Archive | Web Almanac: Security chapter | [open ↗](https://almanac.httparchive.org/en/2024/security) |
 | IANA | Secure Shell (SSH) Protocol Parameters | [open ↗](https://www.iana.org/assignments/ssh-parameters/ssh-parameters.xhtml) |
-| IANA | TLS SignatureScheme registry | [open ↗](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml) |
 | IANA | Transport Layer Security (TLS) Parameters, file dated 5 November 2026 | [open ↗](https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml) |
 | J. Schauma | Post-quantum cryptography use on the top 1M sites (monthly scans) | [open ↗](https://www.netmeister.org/blog/pqc-use-2026-09.html) |
 | K. Gopalam | Post-quantum TLS across Tranco, Umbrella and Majestic: cohort scan of 15–17 November 2026, corrected 22 November 2026 |  |
 | K. Gopalam | The Post-Quantum Paradox: Measuring How Long Classical Cryptography Keeps Protecting Traffic After a Post-Quantum Migration |  |
 | K. Gopalam | pqdoctor 0.6.2 accuracy pass: benchmark, confirmation and reference-client results |  |
-| K. Gopalam | pqdoctor: post-quantum TLS diagnostics, version 0.4.0 | [open ↗](https://pqdoctor.com) |
+| K. Gopalam | pqdoctor: post-quantum TLS diagnostics, version 0.6.2 | [open ↗](https://pqdoctor.com) |
 | Microsoft | ADV200011: Microsoft Guidance for Addressing Security Feature Bypass in GRUB (CVE-2020-10713) | [open ↗](https://msrc.microsoft.com/update-guide/vulnerability/ADV200011) |
 | Microsoft | Microsoft Trusted Root Program Requirements | [open ↗](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Requirements.md) |
 | Microsoft | TLS key exchange policy – Azure Front Door | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
-| Microsoft | TLS key exchange policy – Azure Front Door. Microsoft Learn, November 2026 | [open ↗](https://learn.microsoft.com/en-us/azure/frontdoor/tls-key-exchange-policy) |
 | Microsoft | Transport Layer Security (TLS) registry settings: ServerCacheTime. Microsoft Learn | [open ↗](https://learn.microsoft.com/en-us/windows-server/security/tls/tls-registry-settings) |
+| ModSecurity | ModSecurity history | [open ↗](https://modsecurity.org/history/) |
+| Mozilla | NSS lib/ssl/sslimpl.h (ssl_ticket_lifetime) and lib/ssl/tls13con.c | [open ↗](https://searchfox.org/mozilla-central/source/security/nss/lib/ssl/sslimpl.h) |
 | NCCoE | Migration to Post-Quantum Cryptography project | [open ↗](https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc) |
+| NGINX | Module ngx_http_upstream_module: keepalive_time | [open ↗](https://nginx.org/en/docs/http/ngx_http_upstream_module.html) |
+| NIST pqc-forum | NIST pqc-forum discussion thread on the ML-DSA signing failure rate |  |
 | NSA | CNSA Suite 2.0 FAQ | [open ↗](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) |
 | National Security Agency | Announcing the Commercial National Security Algorithm Suite 2.0 | [open ↗](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) |
 | National Security Agency | Immediate Actions to Push Toward Post-Quantum | [open ↗](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) |
 | National Security Agency | The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ | [open ↗](https://media.defense.gov/) |
-| Nordic Semiconductor | nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security). | [open ↗](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html) |
-| Nordic Semiconductor | nRF5340 Product Specification. | [open ↗](https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html) |
-| OpenSSL | OpenSSL 3.5 release notes | [open ↗](https://openssl-library.org/news/openssl-3.5-notes/) |
+| Nordic Semiconductor | nRF Connect SDK documentation, v3.4.1: nRF Security (nrf_security) | [open ↗](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/libraries/security/nrf_security/index.html) |
+| Nordic Semiconductor | nRF5340 Product Specification | [open ↗](https://docs.nordicsemi.com/bundle/ps_nrf5340/page/keyfeatures_html5.html) |
+| OWASP Quantum Security Project | QS05:2026 – Software Crypto-Agility Failures. Quantum Top 10, draft v0.3 | [open ↗](https://github.com/owasp/quantum-security-project) |
 | OpenSSL | SSL_CTX_set1_curves(3), OpenSSL 3.5: SSL_get_negotiated_group | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/) |
 | OpenSSL | SSL_CTX_set_timeout(3) and SSL_CTX_set_options(3), OpenSSL 3.5 | [open ↗](https://docs.openssl.org/3.5/man3/SSL_CTX_set_timeout/) |
-| OpenSSL Project | OpenSSL 3.5 release notes (ML-KEM support) | [open ↗](https://github.com/openssl/openssl/blob/openssl-3.5/CHANGES.md) |
-| Python Cryptographic Authority | pyca/cryptography. | [open ↗](https://cryptography.io/) |
+| OpenSSL Project | OpenSSL 3.5 release notes | [open ↗](https://openssl-library.org/news/openssl-3.5-notes/) |
+| Oracle | Java Secure Socket Extension (JSSE) Reference Guide, Java SE 23; OpenJDK SSLSessionContextImpl | [open ↗](https://docs.oracle.com/en/java/javase/23/security/java-secure-socket-extension-jsse-reference-guide.html) |
+| Oracle | The keytool Command (Java SE 25) | [open ↗](https://docs.oracle.com/en/java/javase/25/docs/specs/man/keytool.html) |
+| PQprobe | PQprobe documentation | [open ↗](https://pqprobe.com/docs) |
+| PostQ | PostQ: methodology | [open ↗](https://postq.dev/methodology) |
+| PostQuant | PostQuant: Quantum Readiness Scanner | [open ↗](https://www.postquant.dev/) |
+| Python Cryptographic Authority | pyca/cryptography | [open ↗](https://cryptography.io/) |
 | Quad9 | Quad9 services | [open ↗](https://docs.quad9.net/services/) |
 | Qualys SSL Labs | SSL Pulse monthly data | [open ↗](https://www.ssllabs.com/ssl-pulse/) |
 | RIPE NCC | RIPE Atlas documentation: user-defined measurements, and credits | [open ↗](https://atlas.ripe.net/docs/getting-started/user-defined-measurements/) |
 | STMicroelectronics | AN4621: STM32L4 and STM32L4+ ultra-low-power features overview | [open ↗](https://www.st.com/resource/en/application_note/an4621-stm32l4-and-stm32l4-ultralowpower-features-overview-stmicroelectronics.pdf) |
-| STMicroelectronics | NUCLEO-L4P5ZG: STM32 Nucleo-144 development board with STM32L4P5ZG MCU. | [open ↗](https://www.st.com/en/evaluation-tools/nucleo-l4p5zg.html) |
-| STMicroelectronics | STM32L4P5/Q5 series: ultra-low-power Arm Cortex-M4 MCUs, 120 MHz, up to 1 MB flash, 320 KB SRAM. | [open ↗](https://www.st.com/en/microcontrollers-microprocessors/stm32l4p5-q5.html) |
+| STMicroelectronics | NUCLEO-L4P5ZG: STM32 Nucleo-144 development board with STM32L4P5ZG MCU | [open ↗](https://www.st.com/en/evaluation-tools/nucleo-l4p5zg.html) |
+| STMicroelectronics | STM32L4P5/Q5 series: ultra-low-power Arm Cortex-M4 MCUs, 120 MHz, up to 1 MB flash, 320 KB SRAM | [open ↗](https://www.st.com/en/microcontrollers-microprocessors/stm32l4p5-q5.html) |
 | Signal | Signal Protocol and Post-Quantum Ratchets (SPQR) | [open ↗](https://signal.org/blog/spqr/) |
 | Signal | Technology preview: Sealed sender for Signal | [open ↗](https://signal.org/blog/sealed-sender/) |
 | Signal | The Double Ratchet Algorithm | [open ↗](https://signal.org/docs/specifications/doubleratchet/) |
 | Signal | The PQXDH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/pqxdh/) |
 | Signal | The X3DH Key Agreement Protocol | [open ↗](https://signal.org/docs/specifications/x3dh/) |
-| mupq/pqm4 | README | [open ↗](https://github.com/mupq/pqm4) |
+| The Go Authors | src/crypto/tls/common.go: ticket-key rotation and session-ticket lifetime | [open ↗](https://go.dev/src/crypto/tls/common.go) |
+| Trusted Firmware | Mbed TLS | [open ↗](https://github.com/Mbed-TLS/mbedtls) |
+| isquantumsafe | isquantumsafe: methodology | [open ↗](https://isquantumsafe.net/methodology/) |
 | mupq/pqm4 | benchmarks.md | [open ↗](https://github.com/mupq/pqm4) |
-|  | NIST pqc-forum, discussion thread on the ML-DSA signing failure rate (discussion, secondhand). |  |
+| nginx | Beginner's Guide (master and worker processes) | [open ↗](https://nginx.org/en/docs/beginners_guide.html) |
+| rustls | src/crypto/ring/ticketer.rs, version 0.23.46 | [open ↗](https://docs.rs/rustls/0.23.46/) |
 |  | National Security Agency, Commercial National Security Algorithm Suite 2.0, 2022 |  |
-|  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed). |  |
-|  | STMicroelectronics, application note AN6051, and the STM32L4P5 product page (flash wait states by voltage range and clock). |  |
-|  | esp32-pqc-bench: PQClean ML-KEM, ML-DSA, Falcon and SPHINCS+ with RSA, ECDSA and Ed25519 on the ESP32-D0WD-V3, GitHub repository, 2026 (not peer-reviewed). |  |
+|  | PQShield, talk at MAgiCS 2026 on benchmarking ML-DSA signing (slides, not peer-reviewed) |  |
+|  | STMicroelectronics, application note AN6051, and the STM32L4P5 product page (flash wait states by voltage range and clock) |  |
+|  | esp32-pqc-bench: PQClean ML-KEM, ML-DSA, Falcon and SPHINCS+ with RSA, ECDSA and Ed25519 on the ESP32-D0WD-V3 |  |
